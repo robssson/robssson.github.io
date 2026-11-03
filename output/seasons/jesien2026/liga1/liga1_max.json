@@ -1,5 +1,294 @@
 [
   {
+    "tmid": "t_76AK_7053_lg_0_337g_BPcZ_HJ15",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Adrian Ochel",
+    "player2": "Franciszek Kukiełka",
+    "score": "7:3",
+    "max_count": {
+      "Adrian Ochel": 0,
+      "Franciszek Kukiełka": 0
+    },
+    "maxes": {
+      "Adrian Ochel": [],
+      "Franciszek Kukiełka": []
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_147l_wtkR_xD73",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Tomasz Krzysztof",
+    "player2": "Piotrek Gryga",
+    "score": "5:7",
+    "max_count": {
+      "Tomasz Krzysztof": 0,
+      "Piotrek Gryga": 0
+    },
+    "maxes": {
+      "Tomasz Krzysztof": [],
+      "Piotrek Gryga": []
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_huuw_UWZy_h46b",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Jarosław Gryga",
+    "player2": "Tomi Tomasz",
+    "score": "4:7",
+    "max_count": {
+      "Jarosław Gryga": 1,
+      "Tomi Tomasz": 0
+    },
+    "maxes": {
+      "Jarosław Gryga": [
+        180
+      ],
+      "Tomi Tomasz": []
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_wln4_HJ15_xD73",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Franciszek Kukiełka",
+    "player2": "Tomasz Krzysztof",
+    "score": "7:3",
+    "max_count": {
+      "Franciszek Kukiełka": 0,
+      "Tomasz Krzysztof": 0
+    },
+    "maxes": {
+      "Franciszek Kukiełka": [],
+      "Tomasz Krzysztof": []
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_pe17_UWZy_clh0",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Mariusz Olchawa",
+    "player2": "Jarosław Gryga",
+    "score": "7:3",
+    "max_count": {
+      "Mariusz Olchawa": 0,
+      "Jarosław Gryga": 0
+    },
+    "maxes": {
+      "Mariusz Olchawa": [],
+      "Jarosław Gryga": []
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_g4st_h46b_wtkR",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Piotrek Gryga",
+    "player2": "Tomi Tomasz",
+    "score": "7:2",
+    "max_count": {
+      "Piotrek Gryga": 1,
+      "Tomi Tomasz": 0
+    },
+    "maxes": {
+      "Piotrek Gryga": [
+        180
+      ],
+      "Tomi Tomasz": []
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_ahpx_Wftc_kSVd",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Waldemar Kopacz",
+    "player2": "Mateusz Pięta",
+    "score": "4:7",
+    "max_count": {
+      "Waldemar Kopacz": 0,
+      "Mateusz Pięta": 1
+    },
+    "maxes": {
+      "Waldemar Kopacz": [],
+      "Mateusz Pięta": [
+        180
+      ]
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_72tk_3fIJ_xD73",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Hubert Sułek",
+    "player2": "Tomasz Krzysztof",
+    "score": "7:1",
+    "max_count": {
+      "Hubert Sułek": 1,
+      "Tomasz Krzysztof": 0
+    },
+    "maxes": {
+      "Hubert Sułek": [
+        180
+      ],
+      "Tomasz Krzysztof": []
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_y6or_BPcZ_HJ15",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Franciszek Kukiełka",
+    "player2": "Adrian Ochel",
+    "score": "3:7",
+    "max_count": {
+      "Franciszek Kukiełka": 0,
+      "Adrian Ochel": 1
+    },
+    "maxes": {
+      "Franciszek Kukiełka": [],
+      "Adrian Ochel": [
+        180
+      ]
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_pj7l_kSVd_xD73",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Tomasz Krzysztof",
+    "player2": "Mateusz Pięta",
+    "score": "2:7",
+    "max_count": {
+      "Tomasz Krzysztof": 0,
+      "Mateusz Pięta": 1
+    },
+    "maxes": {
+      "Tomasz Krzysztof": [],
+      "Mateusz Pięta": [
+        180
+      ]
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_80n9_BPcZ_clh0",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Mariusz Olchawa",
+    "player2": "Adrian Ochel",
+    "score": "1:7",
+    "max_count": {
+      "Mariusz Olchawa": 0,
+      "Adrian Ochel": 1
+    },
+    "maxes": {
+      "Mariusz Olchawa": [],
+      "Adrian Ochel": [
+        180
+      ]
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_cp1u_3fIJ_HJ15",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Franciszek Kukiełka",
+    "player2": "Hubert Sułek",
+    "score": "7:0",
+    "max_count": {
+      "Franciszek Kukiełka": 0,
+      "Hubert Sułek": 0
+    },
+    "maxes": {
+      "Franciszek Kukiełka": [],
+      "Hubert Sułek": []
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_w6cl_Wftc_h46b",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Waldemar Kopacz",
+    "player2": "Tomi Tomasz",
+    "score": "7:4",
+    "max_count": {
+      "Waldemar Kopacz": 0,
+      "Tomi Tomasz": 0
+    },
+    "maxes": {
+      "Waldemar Kopacz": [],
+      "Tomi Tomasz": []
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_9byr_UWZy_wtkR",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Piotrek Gryga",
+    "player2": "Jarosław Gryga",
+    "score": "7:4",
+    "max_count": {
+      "Piotrek Gryga": 0,
+      "Jarosław Gryga": 0
+    },
+    "maxes": {
+      "Piotrek Gryga": [],
+      "Jarosław Gryga": []
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_qmp8_BPcZ_kSVd",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Mateusz Pięta",
+    "player2": "Adrian Ochel",
+    "score": "7:3",
+    "max_count": {
+      "Mateusz Pięta": 2,
+      "Adrian Ochel": 0
+    },
+    "maxes": {
+      "Mateusz Pięta": [
+        180,
+        180
+      ],
+      "Adrian Ochel": []
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_p5rf_3fIJ_Wftc",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Waldemar Kopacz",
+    "player2": "Hubert Sułek",
+    "score": "7:3",
+    "max_count": {
+      "Waldemar Kopacz": 0,
+      "Hubert Sułek": 0
+    },
+    "maxes": {
+      "Waldemar Kopacz": [],
+      "Hubert Sułek": []
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_mda3_HJ15_clh0",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Franciszek Kukiełka",
+    "player2": "Mariusz Olchawa",
+    "score": "7:3",
+    "max_count": {
+      "Franciszek Kukiełka": 0,
+      "Mariusz Olchawa": 0
+    },
+    "maxes": {
+      "Franciszek Kukiełka": [],
+      "Mariusz Olchawa": []
+    }
+  },
+  {
     "tmid": "t_76AK_7053_lg_0_5qd5_RNEe_wtkR",
     "title": "Tomi Dart Club Jesień 2026 1 Liga",
     "group": null,
