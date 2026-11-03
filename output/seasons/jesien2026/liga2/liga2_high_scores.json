@@ -1012,6 +1012,328 @@
     }
   },
   {
+    "tmid": "t_JTh9_1380_lg_0_e6t6_1eJf_j4TE",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Wiktor Borowiec",
+    "player2": "Grzegorz Kulig",
+    "score": "7:2",
+    "scores_count": {
+      "Wiktor Borowiec": 0,
+      "Grzegorz Kulig": 0
+    },
+    "scores": {
+      "Wiktor Borowiec": [],
+      "Grzegorz Kulig": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_l5ai_SVGN_u8zm",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Roman Flasza",
+    "player2": "Jakub Tota",
+    "score": "7:4",
+    "scores_count": {
+      "Roman Flasza": 0,
+      "Jakub Tota": 0
+    },
+    "scores": {
+      "Roman Flasza": [],
+      "Jakub Tota": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_e5mk_1eJf_YS7b",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Rafał Zahora",
+    "player2": "Wiktor Borowiec",
+    "score": "3:7",
+    "scores_count": {
+      "Rafał Zahora": 1,
+      "Wiktor Borowiec": 0
+    },
+    "scores": {
+      "Rafał Zahora": [
+        171
+      ],
+      "Wiktor Borowiec": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_ykq9_1eJf_KVvF",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Tomasz Gałek",
+    "player2": "Wiktor Borowiec",
+    "score": "7:5",
+    "scores_count": {
+      "Tomasz Gałek": 0,
+      "Wiktor Borowiec": 0
+    },
+    "scores": {
+      "Tomasz Gałek": [],
+      "Wiktor Borowiec": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_bsvq_j4TE_qi4L",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Maksymilian Grabarz",
+    "player2": "Grzegorz Kulig",
+    "score": "6:6",
+    "scores_count": {
+      "Maksymilian Grabarz": 0,
+      "Grzegorz Kulig": 0
+    },
+    "scores": {
+      "Maksymilian Grabarz": [],
+      "Grzegorz Kulig": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_8bku_YS7b_u8zm",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Roman Flasza",
+    "player2": "Rafał Zahora",
+    "score": "7:1",
+    "scores_count": {
+      "Roman Flasza": 0,
+      "Rafał Zahora": 0
+    },
+    "scores": {
+      "Roman Flasza": [],
+      "Rafał Zahora": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_6se8_SVGN_cFZQ",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Jakub Tota",
+    "player2": "Wojtek Flasza",
+    "score": "7:5",
+    "scores_count": {
+      "Jakub Tota": 0,
+      "Wojtek Flasza": 0
+    },
+    "scores": {
+      "Jakub Tota": [],
+      "Wojtek Flasza": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_pw1w_XtFw_u8zm",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Roman Flasza",
+    "player2": "Wiktor Święch",
+    "score": "7:0",
+    "scores_count": {
+      "Roman Flasza": 0,
+      "Wiktor Święch": 0
+    },
+    "scores": {
+      "Roman Flasza": [],
+      "Wiktor Święch": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_95wu_1eJf_cFZQ",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Wiktor Borowiec",
+    "player2": "Wojtek Flasza",
+    "score": "7:2",
+    "scores_count": {
+      "Wiktor Borowiec": 0,
+      "Wojtek Flasza": 0
+    },
+    "scores": {
+      "Wiktor Borowiec": [],
+      "Wojtek Flasza": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_y8yw_YS7b_qi4L",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Maksymilian Grabarz",
+    "player2": "Rafał Zahora",
+    "score": "5:7",
+    "scores_count": {
+      "Maksymilian Grabarz": 0,
+      "Rafał Zahora": 0
+    },
+    "scores": {
+      "Maksymilian Grabarz": [],
+      "Rafał Zahora": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_5yic_KVvF_j4TE",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Tomasz Gałek",
+    "player2": "Grzegorz Kulig",
+    "score": "5:7",
+    "scores_count": {
+      "Tomasz Gałek": 0,
+      "Grzegorz Kulig": 0
+    },
+    "scores": {
+      "Tomasz Gałek": [],
+      "Grzegorz Kulig": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_vtag_SVGN_sdGz",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Szymon Put",
+    "player2": "Jakub Tota",
+    "score": "4:7",
+    "scores_count": {
+      "Szymon Put": 0,
+      "Jakub Tota": 0
+    },
+    "scores": {
+      "Szymon Put": [],
+      "Jakub Tota": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_e6g7_XtFw_YS7b",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Wiktor Święch",
+    "player2": "Rafał Zahora",
+    "score": "1:7",
+    "scores_count": {
+      "Wiktor Święch": 0,
+      "Rafał Zahora": 0
+    },
+    "scores": {
+      "Wiktor Święch": [],
+      "Rafał Zahora": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_tts5_1eJf_qi4L",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Wiktor Borowiec",
+    "player2": "Maksymilian Grabarz",
+    "score": "7:4",
+    "scores_count": {
+      "Wiktor Borowiec": 0,
+      "Maksymilian Grabarz": 0
+    },
+    "scores": {
+      "Wiktor Borowiec": [],
+      "Maksymilian Grabarz": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_q1wa_KVvF_u8zm",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Roman Flasza",
+    "player2": "Tomasz Gałek",
+    "score": "7:1",
+    "scores_count": {
+      "Roman Flasza": 0,
+      "Tomasz Gałek": 0
+    },
+    "scores": {
+      "Roman Flasza": [],
+      "Tomasz Gałek": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_a19y_cFZQ_j4TE",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Wojtek Flasza",
+    "player2": "Grzegorz Kulig",
+    "score": "7:4",
+    "scores_count": {
+      "Wojtek Flasza": 0,
+      "Grzegorz Kulig": 0
+    },
+    "scores": {
+      "Wojtek Flasza": [],
+      "Grzegorz Kulig": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_jbus_YS7b_sdGz",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Szymon Put",
+    "player2": "Rafał Zahora",
+    "score": "1:7",
+    "scores_count": {
+      "Szymon Put": 0,
+      "Rafał Zahora": 0
+    },
+    "scores": {
+      "Szymon Put": [],
+      "Rafał Zahora": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_7xoe_XtFw_qi4L",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Maksymilian Grabarz",
+    "player2": "Wiktor Święch",
+    "score": "6:6",
+    "scores_count": {
+      "Maksymilian Grabarz": 0,
+      "Wiktor Święch": 0
+    },
+    "scores": {
+      "Maksymilian Grabarz": [],
+      "Wiktor Święch": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_r1cg_1eJf_sdGz",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Wiktor Borowiec",
+    "player2": "Szymon Put",
+    "score": "7:3",
+    "scores_count": {
+      "Wiktor Borowiec": 0,
+      "Szymon Put": 0
+    },
+    "scores": {
+      "Wiktor Borowiec": [],
+      "Szymon Put": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_5qrk_YS7b_j4TE",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Grzegorz Kulig",
+    "player2": "Rafał Zahora",
+    "score": "2:7",
+    "scores_count": {
+      "Grzegorz Kulig": 0,
+      "Rafał Zahora": 0
+    },
+    "scores": {
+      "Grzegorz Kulig": [],
+      "Rafał Zahora": []
+    }
+  },
+  {
     "tmid": "t_JTh9_1380_lg_0_l3hp_1eJf_qi4L",
     "title": "Tomi Dart Club Jesień 2026 2 Liga B",
     "group": "B",
