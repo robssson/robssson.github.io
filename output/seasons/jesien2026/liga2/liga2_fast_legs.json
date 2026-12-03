@@ -1,11 +1,215 @@
 [
   {
+    "tmid": "t_4UPX_3308_lg_0_ch17_3JFn_3TAv",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga A",
+    "group": "A",
+    "player1": "Michał Kowalinski",
+    "player2": "Krystian Sułek",
+    "score": "4:7",
+    "fast_legs_count": {
+      "Michał Kowalinski": 0,
+      "Krystian Sułek": 1
+    },
+    "fast_legs": {
+      "Michał Kowalinski": [],
+      "Krystian Sułek": [
+        18
+      ]
+    },
+    "average": {
+      "Michał Kowalinski": 49.062913907284766,
+      "Krystian Sułek": 52.84158415841584
+    }
+  },
+  {
+    "tmid": "t_4UPX_3308_lg_0_9d4m_3JFn_3TAv",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga A",
+    "group": "A",
+    "player1": "Krystian Sułek",
+    "player2": "Michał Kowalinski",
+    "score": "6:6",
+    "fast_legs_count": {
+      "Krystian Sułek": 0,
+      "Michał Kowalinski": 0
+    },
+    "fast_legs": {
+      "Krystian Sułek": [],
+      "Michał Kowalinski": []
+    },
+    "average": {
+      "Krystian Sułek": 56.016891891891895,
+      "Michał Kowalinski": 57.36610169491525
+    }
+  },
+  {
+    "tmid": "t_4UPX_3308_lg_0_kszi_3TAv_d9Th",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga A",
+    "group": "A",
+    "player1": "Maciek Filipowski",
+    "player2": "Krystian Sułek",
+    "score": "1:7",
+    "fast_legs_count": {
+      "Maciek Filipowski": 0,
+      "Krystian Sułek": 0
+    },
+    "fast_legs": {
+      "Maciek Filipowski": [],
+      "Krystian Sułek": []
+    },
+    "average": {
+      "Maciek Filipowski": 45.42465753424658,
+      "Krystian Sułek": 54.908256880733944
+    }
+  },
+  {
+    "tmid": "t_4UPX_3308_lg_0_mjep_3TAv_d9Th",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga A",
+    "group": "A",
+    "player1": "Krystian Sułek",
+    "player2": "Maciek Filipowski",
+    "score": "7:0",
+    "fast_legs_count": {
+      "Krystian Sułek": 0,
+      "Maciek Filipowski": 0
+    },
+    "fast_legs": {
+      "Krystian Sułek": [],
+      "Maciek Filipowski": []
+    },
+    "average": {
+      "Krystian Sułek": 57.80769230769231,
+      "Maciek Filipowski": 48.86206896551724
+    }
+  },
+  {
+    "tmid": "t_4UPX_3308_lg_0_szrr_X6iZ_d9Th",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga A",
+    "group": "A",
+    "player1": "Maciek Filipowski",
+    "player2": "Dominik Cierniak",
+    "score": "6:6",
+    "fast_legs_count": {
+      "Maciek Filipowski": 0,
+      "Dominik Cierniak": 0
+    },
+    "fast_legs": {
+      "Maciek Filipowski": [],
+      "Dominik Cierniak": []
+    },
+    "average": {
+      "Maciek Filipowski": 39.33033707865169,
+      "Dominik Cierniak": 38.351351351351354
+    }
+  },
+  {
+    "tmid": "t_4UPX_3308_lg_0_egx1_3TAv_6Col",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga A",
+    "group": "A",
+    "player1": "Paweł Cefal",
+    "player2": "Krystian Sułek",
+    "score": "3:7",
+    "fast_legs_count": {
+      "Paweł Cefal": 0,
+      "Krystian Sułek": 0
+    },
+    "fast_legs": {
+      "Paweł Cefal": [],
+      "Krystian Sułek": []
+    },
+    "average": {
+      "Paweł Cefal": 49.38376383763838,
+      "Krystian Sułek": 52.18248175182482
+    }
+  },
+  {
+    "tmid": "t_4UPX_3308_lg_0_2a3s_6Col_GkoY",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga A",
+    "group": "A",
+    "player1": "Tomasz Pilecki",
+    "player2": "Paweł Cefal",
+    "score": "7:5",
+    "fast_legs_count": {
+      "Tomasz Pilecki": 0,
+      "Paweł Cefal": 0
+    },
+    "fast_legs": {
+      "Tomasz Pilecki": [],
+      "Paweł Cefal": []
+    },
+    "average": {
+      "Tomasz Pilecki": 50.17151162790697,
+      "Paweł Cefal": 49.02932551319648
+    }
+  },
+  {
+    "tmid": "t_4UPX_3308_lg_0_yok1_3TAv_X6iZ",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga A",
+    "group": "A",
+    "player1": "Dominik Cierniak",
+    "player2": "Krystian Sułek",
+    "score": "0:7",
+    "fast_legs_count": {
+      "Dominik Cierniak": 0,
+      "Krystian Sułek": 0
+    },
+    "fast_legs": {
+      "Dominik Cierniak": [],
+      "Krystian Sułek": []
+    },
+    "average": {
+      "Dominik Cierniak": 39.614285714285714,
+      "Krystian Sułek": 50.1
+    }
+  },
+  {
+    "tmid": "t_4UPX_3308_lg_0_69et_3TAv_GkoY",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga A",
+    "group": "A",
+    "player1": "Krystian Sułek",
+    "player2": "Tomasz Pilecki",
+    "score": "6:6",
+    "fast_legs_count": {
+      "Krystian Sułek": 1,
+      "Tomasz Pilecki": 0
+    },
+    "fast_legs": {
+      "Krystian Sułek": [
+        17
+      ],
+      "Tomasz Pilecki": []
+    },
+    "average": {
+      "Krystian Sułek": 56.54220779220779,
+      "Tomasz Pilecki": 52.32154340836013
+    }
+  },
+  {
+    "tmid": "t_4UPX_3308_lg_0_t7ys_6Col_X6iZ",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga A",
+    "group": "A",
+    "player1": "Dominik Cierniak",
+    "player2": "Paweł Cefal",
+    "score": "3:7",
+    "fast_legs_count": {
+      "Dominik Cierniak": 0,
+      "Paweł Cefal": 0
+    },
+    "fast_legs": {
+      "Dominik Cierniak": [],
+      "Paweł Cefal": []
+    },
+    "average": {
+      "Dominik Cierniak": 41.187290969899664,
+      "Paweł Cefal": 48.89
+    }
+  },
+  {
     "tmid": "t_4UPX_3308_lg_0_38ds_X6iZ_d9Th",
     "title": "Tomi Dart Club Jesień 2026 2 Liga A",
     "group": "A",
     "player1": "Dominik Cierniak",
     "player2": "Maciek Filipowski",
-    "score": "6:4",
+    "score": "7:4",
     "fast_legs_count": {
       "Dominik Cierniak": 0,
       "Maciek Filipowski": 0
@@ -15,8 +219,8 @@
       "Maciek Filipowski": []
     },
     "average": {
-      "Dominik Cierniak": 45.34285714285714,
-      "Maciek Filipowski": 45.309375
+      "Dominik Cierniak": 45.756521739130434,
+      "Maciek Filipowski": 45.70028818443804
     }
   },
   {
@@ -1288,6 +1492,266 @@
     "average": {
       "Michał Kowalinski": 53.66550522648084,
       "Jakub Lipka": 58.96907216494845
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_mmk4_qi4L_u8zm",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Maksymilian Grabarz",
+    "player2": "Roman Flasza",
+    "score": "1:7",
+    "fast_legs_count": {
+      "Maksymilian Grabarz": 0,
+      "Roman Flasza": 0
+    },
+    "fast_legs": {
+      "Maksymilian Grabarz": [],
+      "Roman Flasza": []
+    },
+    "average": {
+      "Maksymilian Grabarz": 39.09090909090909,
+      "Roman Flasza": 51.35897435897436
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_7mmg_KVvF_XtFw",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Wiktor Święch",
+    "player2": "Tomasz Gałek",
+    "score": "7:4",
+    "fast_legs_count": {
+      "Wiktor Święch": 0,
+      "Tomasz Gałek": 0
+    },
+    "fast_legs": {
+      "Wiktor Święch": [],
+      "Tomasz Gałek": []
+    },
+    "average": {
+      "Wiktor Święch": 47.11504424778761,
+      "Tomasz Gałek": 45.964285714285715
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_qaao_XtFw_qi4L",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Wiktor Święch",
+    "player2": "Maksymilian Grabarz",
+    "score": "7:5",
+    "fast_legs_count": {
+      "Wiktor Święch": 0,
+      "Maksymilian Grabarz": 0
+    },
+    "fast_legs": {
+      "Wiktor Święch": [],
+      "Maksymilian Grabarz": []
+    },
+    "average": {
+      "Wiktor Święch": 47.346049046321525,
+      "Maksymilian Grabarz": 46.073170731707314
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_nwhi_XtFw_YS7b",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Rafał Zahora",
+    "player2": "Wiktor Święch",
+    "score": "7:4",
+    "fast_legs_count": {
+      "Rafał Zahora": 0,
+      "Wiktor Święch": 0
+    },
+    "fast_legs": {
+      "Rafał Zahora": [],
+      "Wiktor Święch": []
+    },
+    "average": {
+      "Rafał Zahora": 47.472622478386164,
+      "Wiktor Święch": 41.95639534883721
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_jkxs_SVGN_YS7b",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Jakub Tota",
+    "player2": "Rafał Zahora",
+    "score": "6:6",
+    "fast_legs_count": {
+      "Jakub Tota": 0,
+      "Rafał Zahora": 0
+    },
+    "fast_legs": {
+      "Jakub Tota": [],
+      "Rafał Zahora": []
+    },
+    "average": {
+      "Jakub Tota": 49.588235294117645,
+      "Rafał Zahora": 48.9375
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_r7ig_1eJf_SVGN",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Jakub Tota",
+    "player2": "Wiktor Borowiec",
+    "score": "2:7",
+    "fast_legs_count": {
+      "Jakub Tota": 0,
+      "Wiktor Borowiec": 0
+    },
+    "fast_legs": {
+      "Jakub Tota": [],
+      "Wiktor Borowiec": []
+    },
+    "average": {
+      "Jakub Tota": 49.643153526970956,
+      "Wiktor Borowiec": 55.06967213114754
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_69pj_KVvF_YS7b",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Tomasz Gałek",
+    "player2": "Rafał Zahora",
+    "score": "6:6",
+    "fast_legs_count": {
+      "Tomasz Gałek": 0,
+      "Rafał Zahora": 0
+    },
+    "fast_legs": {
+      "Tomasz Gałek": [],
+      "Rafał Zahora": []
+    },
+    "average": {
+      "Tomasz Gałek": 49.678260869565214,
+      "Rafał Zahora": 45.75213675213675
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_pn6b_SVGN_qi4L",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Maksymilian Grabarz",
+    "player2": "Jakub Tota",
+    "score": "7:1",
+    "fast_legs_count": {
+      "Maksymilian Grabarz": 0,
+      "Jakub Tota": 0
+    },
+    "fast_legs": {
+      "Maksymilian Grabarz": [],
+      "Jakub Tota": []
+    },
+    "average": {
+      "Maksymilian Grabarz": 43.06521739130435,
+      "Jakub Tota": 40.65217391304348
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_4ss7_1eJf_YS7b",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Wiktor Borowiec",
+    "player2": "Rafał Zahora",
+    "score": "6:6",
+    "fast_legs_count": {
+      "Wiktor Borowiec": 0,
+      "Rafał Zahora": 0
+    },
+    "fast_legs": {
+      "Wiktor Borowiec": [],
+      "Rafał Zahora": []
+    },
+    "average": {
+      "Wiktor Borowiec": 53.42769230769231,
+      "Rafał Zahora": 51.46153846153846
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_hz1p_KVvF_sdGz",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Tomasz Gałek",
+    "player2": "Szymon Put",
+    "score": "7:2",
+    "fast_legs_count": {
+      "Tomasz Gałek": 0,
+      "Szymon Put": 0
+    },
+    "fast_legs": {
+      "Tomasz Gałek": [],
+      "Szymon Put": []
+    },
+    "average": {
+      "Tomasz Gałek": 43.56310679611651,
+      "Szymon Put": 38.56026058631922
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_hbka_YS7b_sdGz",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Rafał Zahora",
+    "player2": "Szymon Put",
+    "score": "7:1",
+    "fast_legs_count": {
+      "Rafał Zahora": 0,
+      "Szymon Put": 0
+    },
+    "fast_legs": {
+      "Rafał Zahora": [],
+      "Szymon Put": []
+    },
+    "average": {
+      "Rafał Zahora": 46.55813953488372,
+      "Szymon Put": 40.8046875
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_mbg9_1eJf_KVvF",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Wiktor Borowiec",
+    "player2": "Tomasz Gałek",
+    "score": "7:2",
+    "fast_legs_count": {
+      "Wiktor Borowiec": 0,
+      "Tomasz Gałek": 0
+    },
+    "fast_legs": {
+      "Wiktor Borowiec": [],
+      "Tomasz Gałek": []
+    },
+    "average": {
+      "Wiktor Borowiec": 54.64372469635627,
+      "Tomasz Gałek": 51.49792531120332
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_fhmw_qi4L_sdGz",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Maksymilian Grabarz",
+    "player2": "Szymon Put",
+    "score": "7:3",
+    "fast_legs_count": {
+      "Maksymilian Grabarz": 0,
+      "Szymon Put": 0
+    },
+    "fast_legs": {
+      "Maksymilian Grabarz": [],
+      "Szymon Put": []
+    },
+    "average": {
+      "Maksymilian Grabarz": 41.030640668523674,
+      "Szymon Put": 38.9585635359116
     }
   },
   {

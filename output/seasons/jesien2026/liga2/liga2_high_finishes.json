@@ -1,17 +1,187 @@
 [
   {
+    "tmid": "t_4UPX_3308_lg_0_ch17_3JFn_3TAv",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga A",
+    "group": "A",
+    "player1": "Michał Kowalinski",
+    "player2": "Krystian Sułek",
+    "score": "4:7",
+    "high_finishes_count": {
+      "Michał Kowalinski": 0,
+      "Krystian Sułek": 1
+    },
+    "high_finishes": {
+      "Michał Kowalinski": [],
+      "Krystian Sułek": [
+        144
+      ]
+    }
+  },
+  {
+    "tmid": "t_4UPX_3308_lg_0_9d4m_3JFn_3TAv",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga A",
+    "group": "A",
+    "player1": "Krystian Sułek",
+    "player2": "Michał Kowalinski",
+    "score": "6:6",
+    "high_finishes_count": {
+      "Krystian Sułek": 0,
+      "Michał Kowalinski": 1
+    },
+    "high_finishes": {
+      "Krystian Sułek": [],
+      "Michał Kowalinski": [
+        127
+      ]
+    }
+  },
+  {
+    "tmid": "t_4UPX_3308_lg_0_kszi_3TAv_d9Th",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga A",
+    "group": "A",
+    "player1": "Maciek Filipowski",
+    "player2": "Krystian Sułek",
+    "score": "1:7",
+    "high_finishes_count": {
+      "Maciek Filipowski": 0,
+      "Krystian Sułek": 0
+    },
+    "high_finishes": {
+      "Maciek Filipowski": [],
+      "Krystian Sułek": []
+    }
+  },
+  {
+    "tmid": "t_4UPX_3308_lg_0_mjep_3TAv_d9Th",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga A",
+    "group": "A",
+    "player1": "Krystian Sułek",
+    "player2": "Maciek Filipowski",
+    "score": "7:0",
+    "high_finishes_count": {
+      "Krystian Sułek": 0,
+      "Maciek Filipowski": 0
+    },
+    "high_finishes": {
+      "Krystian Sułek": [],
+      "Maciek Filipowski": []
+    }
+  },
+  {
+    "tmid": "t_4UPX_3308_lg_0_szrr_X6iZ_d9Th",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga A",
+    "group": "A",
+    "player1": "Maciek Filipowski",
+    "player2": "Dominik Cierniak",
+    "score": "6:6",
+    "high_finishes_count": {
+      "Maciek Filipowski": 0,
+      "Dominik Cierniak": 0
+    },
+    "high_finishes": {
+      "Maciek Filipowski": [],
+      "Dominik Cierniak": []
+    }
+  },
+  {
+    "tmid": "t_4UPX_3308_lg_0_egx1_3TAv_6Col",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga A",
+    "group": "A",
+    "player1": "Paweł Cefal",
+    "player2": "Krystian Sułek",
+    "score": "3:7",
+    "high_finishes_count": {
+      "Paweł Cefal": 0,
+      "Krystian Sułek": 0
+    },
+    "high_finishes": {
+      "Paweł Cefal": [],
+      "Krystian Sułek": []
+    }
+  },
+  {
+    "tmid": "t_4UPX_3308_lg_0_2a3s_6Col_GkoY",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga A",
+    "group": "A",
+    "player1": "Tomasz Pilecki",
+    "player2": "Paweł Cefal",
+    "score": "7:5",
+    "high_finishes_count": {
+      "Tomasz Pilecki": 0,
+      "Paweł Cefal": 1
+    },
+    "high_finishes": {
+      "Tomasz Pilecki": [],
+      "Paweł Cefal": [
+        113
+      ]
+    }
+  },
+  {
+    "tmid": "t_4UPX_3308_lg_0_yok1_3TAv_X6iZ",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga A",
+    "group": "A",
+    "player1": "Dominik Cierniak",
+    "player2": "Krystian Sułek",
+    "score": "0:7",
+    "high_finishes_count": {
+      "Dominik Cierniak": 0,
+      "Krystian Sułek": 0
+    },
+    "high_finishes": {
+      "Dominik Cierniak": [],
+      "Krystian Sułek": []
+    }
+  },
+  {
+    "tmid": "t_4UPX_3308_lg_0_69et_3TAv_GkoY",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga A",
+    "group": "A",
+    "player1": "Krystian Sułek",
+    "player2": "Tomasz Pilecki",
+    "score": "6:6",
+    "high_finishes_count": {
+      "Krystian Sułek": 0,
+      "Tomasz Pilecki": 0
+    },
+    "high_finishes": {
+      "Krystian Sułek": [],
+      "Tomasz Pilecki": []
+    }
+  },
+  {
+    "tmid": "t_4UPX_3308_lg_0_t7ys_6Col_X6iZ",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga A",
+    "group": "A",
+    "player1": "Dominik Cierniak",
+    "player2": "Paweł Cefal",
+    "score": "3:7",
+    "high_finishes_count": {
+      "Dominik Cierniak": 0,
+      "Paweł Cefal": 1
+    },
+    "high_finishes": {
+      "Dominik Cierniak": [],
+      "Paweł Cefal": [
+        117
+      ]
+    }
+  },
+  {
     "tmid": "t_4UPX_3308_lg_0_38ds_X6iZ_d9Th",
     "title": "Tomi Dart Club Jesień 2026 2 Liga A",
     "group": "A",
     "player1": "Dominik Cierniak",
     "player2": "Maciek Filipowski",
-    "score": "6:4",
+    "score": "7:4",
     "high_finishes_count": {
-      "Dominik Cierniak": 0,
+      "Dominik Cierniak": 1,
       "Maciek Filipowski": 0
     },
     "high_finishes": {
-      "Dominik Cierniak": [],
+      "Dominik Cierniak": [
+        100
+      ],
       "Maciek Filipowski": []
     }
   },
@@ -1038,6 +1208,218 @@
     "high_finishes": {
       "Michał Kowalinski": [],
       "Jakub Lipka": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_mmk4_qi4L_u8zm",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Maksymilian Grabarz",
+    "player2": "Roman Flasza",
+    "score": "1:7",
+    "high_finishes_count": {
+      "Maksymilian Grabarz": 0,
+      "Roman Flasza": 0
+    },
+    "high_finishes": {
+      "Maksymilian Grabarz": [],
+      "Roman Flasza": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_7mmg_KVvF_XtFw",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Wiktor Święch",
+    "player2": "Tomasz Gałek",
+    "score": "7:4",
+    "high_finishes_count": {
+      "Wiktor Święch": 0,
+      "Tomasz Gałek": 0
+    },
+    "high_finishes": {
+      "Wiktor Święch": [],
+      "Tomasz Gałek": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_qaao_XtFw_qi4L",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Wiktor Święch",
+    "player2": "Maksymilian Grabarz",
+    "score": "7:5",
+    "high_finishes_count": {
+      "Wiktor Święch": 1,
+      "Maksymilian Grabarz": 0
+    },
+    "high_finishes": {
+      "Wiktor Święch": [
+        100
+      ],
+      "Maksymilian Grabarz": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_nwhi_XtFw_YS7b",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Rafał Zahora",
+    "player2": "Wiktor Święch",
+    "score": "7:4",
+    "high_finishes_count": {
+      "Rafał Zahora": 0,
+      "Wiktor Święch": 0
+    },
+    "high_finishes": {
+      "Rafał Zahora": [],
+      "Wiktor Święch": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_jkxs_SVGN_YS7b",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Jakub Tota",
+    "player2": "Rafał Zahora",
+    "score": "6:6",
+    "high_finishes_count": {
+      "Jakub Tota": 0,
+      "Rafał Zahora": 0
+    },
+    "high_finishes": {
+      "Jakub Tota": [],
+      "Rafał Zahora": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_r7ig_1eJf_SVGN",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Jakub Tota",
+    "player2": "Wiktor Borowiec",
+    "score": "2:7",
+    "high_finishes_count": {
+      "Jakub Tota": 0,
+      "Wiktor Borowiec": 0
+    },
+    "high_finishes": {
+      "Jakub Tota": [],
+      "Wiktor Borowiec": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_69pj_KVvF_YS7b",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Tomasz Gałek",
+    "player2": "Rafał Zahora",
+    "score": "6:6",
+    "high_finishes_count": {
+      "Tomasz Gałek": 0,
+      "Rafał Zahora": 0
+    },
+    "high_finishes": {
+      "Tomasz Gałek": [],
+      "Rafał Zahora": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_pn6b_SVGN_qi4L",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Maksymilian Grabarz",
+    "player2": "Jakub Tota",
+    "score": "7:1",
+    "high_finishes_count": {
+      "Maksymilian Grabarz": 0,
+      "Jakub Tota": 0
+    },
+    "high_finishes": {
+      "Maksymilian Grabarz": [],
+      "Jakub Tota": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_4ss7_1eJf_YS7b",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Wiktor Borowiec",
+    "player2": "Rafał Zahora",
+    "score": "6:6",
+    "high_finishes_count": {
+      "Wiktor Borowiec": 0,
+      "Rafał Zahora": 1
+    },
+    "high_finishes": {
+      "Wiktor Borowiec": [],
+      "Rafał Zahora": [
+        113
+      ]
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_hz1p_KVvF_sdGz",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Tomasz Gałek",
+    "player2": "Szymon Put",
+    "score": "7:2",
+    "high_finishes_count": {
+      "Tomasz Gałek": 0,
+      "Szymon Put": 0
+    },
+    "high_finishes": {
+      "Tomasz Gałek": [],
+      "Szymon Put": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_hbka_YS7b_sdGz",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Rafał Zahora",
+    "player2": "Szymon Put",
+    "score": "7:1",
+    "high_finishes_count": {
+      "Rafał Zahora": 0,
+      "Szymon Put": 0
+    },
+    "high_finishes": {
+      "Rafał Zahora": [],
+      "Szymon Put": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_mbg9_1eJf_KVvF",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Wiktor Borowiec",
+    "player2": "Tomasz Gałek",
+    "score": "7:2",
+    "high_finishes_count": {
+      "Wiktor Borowiec": 0,
+      "Tomasz Gałek": 0
+    },
+    "high_finishes": {
+      "Wiktor Borowiec": [],
+      "Tomasz Gałek": []
+    }
+  },
+  {
+    "tmid": "t_JTh9_1380_lg_0_fhmw_qi4L_sdGz",
+    "title": "Tomi Dart Club Jesień 2026 2 Liga B",
+    "group": "B",
+    "player1": "Maksymilian Grabarz",
+    "player2": "Szymon Put",
+    "score": "7:3",
+    "high_finishes_count": {
+      "Maksymilian Grabarz": 0,
+      "Szymon Put": 0
+    },
+    "high_finishes": {
+      "Maksymilian Grabarz": [],
+      "Szymon Put": []
     }
   },
   {
