@@ -3585,5 +3585,2644 @@
       "Tomasz Pilecki": 43.84,
       "Hubert Sułek": 43.21
     }
+  },
+  {
+    "tmid": "t_FdrX_9016_t3_0_MEPP_iSJS",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Mecz o 3. miejsce",
+    "player1": "Waldemar",
+    "player2": "Grzegorz",
+    "score": "2:3",
+    "fast_legs_count": {
+      "Waldemar": 0,
+      "Grzegorz": 0
+    },
+    "fast_legs": {
+      "Waldemar": [],
+      "Grzegorz": []
+    },
+    "average": {
+      "Waldemar": 53.29,
+      "Grzegorz": 59.95
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_t_2_7MhQ_gNFI",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Finał",
+    "player1": "Mateusz",
+    "player2": "Lipka",
+    "score": "3:4",
+    "fast_legs_count": {
+      "Mateusz": 0,
+      "Lipka": 0
+    },
+    "fast_legs": {
+      "Mateusz": [],
+      "Lipka": []
+    },
+    "average": {
+      "Mateusz": 57.48,
+      "Lipka": 61.22
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_t_1_7MhQ_MEPP",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Półfinał",
+    "player1": "Waldemar",
+    "player2": "Mateusz",
+    "score": "0:3",
+    "fast_legs_count": {
+      "Waldemar": 0,
+      "Mateusz": 1
+    },
+    "fast_legs": {
+      "Waldemar": [],
+      "Mateusz": [
+        15
+      ]
+    },
+    "average": {
+      "Waldemar": 58.3,
+      "Mateusz": 71.57
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_t_1_gNFI_iSJS",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Półfinał",
+    "player1": "Lipka",
+    "player2": "Grzegorz",
+    "score": "3:1",
+    "fast_legs_count": {
+      "Lipka": 0,
+      "Grzegorz": 0
+    },
+    "fast_legs": {
+      "Lipka": [],
+      "Grzegorz": []
+    },
+    "average": {
+      "Lipka": 61.22,
+      "Grzegorz": 57.16
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_t_0_7MhQ_OvH6",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Top 8",
+    "player1": "Mateusz",
+    "player2": "Miedziany",
+    "score": "3:2",
+    "fast_legs_count": {
+      "Mateusz": 0,
+      "Miedziany": 0
+    },
+    "fast_legs": {
+      "Mateusz": [],
+      "Miedziany": []
+    },
+    "average": {
+      "Mateusz": 50.36,
+      "Miedziany": 50.7
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_t_0_iSJS_zhuo",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Top 8",
+    "player1": "Grzegorz",
+    "player2": "Tomek G",
+    "score": "3:1",
+    "fast_legs_count": {
+      "Grzegorz": 0,
+      "Tomek G": 0
+    },
+    "fast_legs": {
+      "Grzegorz": [],
+      "Tomek G": []
+    },
+    "average": {
+      "Grzegorz": 46.59,
+      "Tomek G": 37.98
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_t_0_IcYt_gNFI",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Top 8",
+    "player1": "Lipka",
+    "player2": "Hubert",
+    "score": "3:2",
+    "fast_legs_count": {
+      "Lipka": 0,
+      "Hubert": 0
+    },
+    "fast_legs": {
+      "Lipka": [],
+      "Hubert": []
+    },
+    "average": {
+      "Lipka": 59.43,
+      "Hubert": 53.42
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_t_0_MEPP_WRzV",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Top 8",
+    "player1": "Waldemar",
+    "player2": "Wojtek",
+    "score": "3:0",
+    "fast_legs_count": {
+      "Waldemar": 0,
+      "Wojtek": 0
+    },
+    "fast_legs": {
+      "Waldemar": [],
+      "Wojtek": []
+    },
+    "average": {
+      "Waldemar": 51.83,
+      "Wojtek": 51.03
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_rr_0_MEPP_zhuo",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 1",
+    "player1": "Tomek G",
+    "player2": "Waldemar",
+    "score": "0:3",
+    "fast_legs_count": {
+      "Tomek G": 0,
+      "Waldemar": 0
+    },
+    "fast_legs": {
+      "Tomek G": [],
+      "Waldemar": []
+    },
+    "average": {
+      "Tomek G": 46.35,
+      "Waldemar": 46.97
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_rr_2_8187_dmIx",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 3",
+    "player1": "Adrian",
+    "player2": "Rafał",
+    "score": "3:2",
+    "fast_legs_count": {
+      "Adrian": 0,
+      "Rafał": 0
+    },
+    "fast_legs": {
+      "Adrian": [],
+      "Rafał": []
+    },
+    "average": {
+      "Adrian": 51.6,
+      "Rafał": 52.29
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_rr_0_L2kw_z3za",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 1",
+    "player1": "Roman",
+    "player2": "Tomi",
+    "score": "3:0",
+    "fast_legs_count": {
+      "Roman": 0,
+      "Tomi": 0
+    },
+    "fast_legs": {
+      "Roman": [],
+      "Tomi": []
+    },
+    "average": {
+      "Roman": 40.99,
+      "Tomi": 41.14
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_rr_1_0MKy_OvH6",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 2",
+    "player1": "Tomek R",
+    "player2": "Miedziany",
+    "score": "2:3",
+    "fast_legs_count": {
+      "Tomek R": 0,
+      "Miedziany": 0
+    },
+    "fast_legs": {
+      "Tomek R": [],
+      "Miedziany": []
+    },
+    "average": {
+      "Tomek R": 49.69,
+      "Miedziany": 51.26
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_rr_2_WRzV_iSJS",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 3",
+    "player1": "Wojtek",
+    "player2": "Grzegorz",
+    "score": "1:3",
+    "fast_legs_count": {
+      "Wojtek": 0,
+      "Grzegorz": 0
+    },
+    "fast_legs": {
+      "Wojtek": [],
+      "Grzegorz": []
+    },
+    "average": {
+      "Wojtek": 56.77,
+      "Grzegorz": 65.47
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_rr_3_7MhQ_IcYt",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 4",
+    "player1": "Hubert",
+    "player2": "Mateusz",
+    "score": "2:3",
+    "fast_legs_count": {
+      "Hubert": 0,
+      "Mateusz": 0
+    },
+    "fast_legs": {
+      "Hubert": [],
+      "Mateusz": []
+    },
+    "average": {
+      "Hubert": 55.91,
+      "Mateusz": 57.05
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_rr_0_z3za_zhuo",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 1",
+    "player1": "Tomek G",
+    "player2": "Tomi",
+    "score": "3:1",
+    "fast_legs_count": {
+      "Tomek G": 0,
+      "Tomi": 0
+    },
+    "fast_legs": {
+      "Tomek G": [],
+      "Tomi": []
+    },
+    "average": {
+      "Tomek G": 45.67,
+      "Tomi": 45.79
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_rr_1_gNFI_xgGM",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 2",
+    "player1": "Tomek P",
+    "player2": "Lipka",
+    "score": "0:3",
+    "fast_legs_count": {
+      "Tomek P": 0,
+      "Lipka": 0
+    },
+    "fast_legs": {
+      "Tomek P": [],
+      "Lipka": []
+    },
+    "average": {
+      "Tomek P": 49.45,
+      "Lipka": 69.37
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_rr_2_8187_iSJS",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 3",
+    "player1": "Adrian",
+    "player2": "Grzegorz",
+    "score": "3:2",
+    "fast_legs_count": {
+      "Adrian": 0,
+      "Grzegorz": 0
+    },
+    "fast_legs": {
+      "Adrian": [],
+      "Grzegorz": []
+    },
+    "average": {
+      "Adrian": 49.97,
+      "Grzegorz": 53.32
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_rr_3_FU0P_Z9WL",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 4",
+    "player1": "Daniel",
+    "player2": "Dominik",
+    "score": "3:0",
+    "fast_legs_count": {
+      "Daniel": 0,
+      "Dominik": 0
+    },
+    "fast_legs": {
+      "Daniel": [],
+      "Dominik": []
+    },
+    "average": {
+      "Daniel": 57.08,
+      "Dominik": 50.23
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_rr_1_0MKy_gNFI",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 2",
+    "player1": "Tomek R",
+    "player2": "Lipka",
+    "score": "1:3",
+    "fast_legs_count": {
+      "Tomek R": 0,
+      "Lipka": 1
+    },
+    "fast_legs": {
+      "Tomek R": [],
+      "Lipka": [
+        16
+      ]
+    },
+    "average": {
+      "Tomek R": 52.52,
+      "Lipka": 59.88
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_rr_3_IcYt_Z9WL",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 4",
+    "player1": "Hubert",
+    "player2": "Dominik",
+    "score": "3:0",
+    "fast_legs_count": {
+      "Hubert": 1,
+      "Dominik": 0
+    },
+    "fast_legs": {
+      "Hubert": [
+        18
+      ],
+      "Dominik": []
+    },
+    "average": {
+      "Hubert": 73.92,
+      "Dominik": 41.21
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_rr_0_L2kw_MEPP",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 1",
+    "player1": "Roman",
+    "player2": "Waldemar",
+    "score": "2:3",
+    "fast_legs_count": {
+      "Roman": 0,
+      "Waldemar": 0
+    },
+    "fast_legs": {
+      "Roman": [],
+      "Waldemar": []
+    },
+    "average": {
+      "Roman": 57.77,
+      "Waldemar": 60.75
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_rr_2_dmIx_iSJS",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 3",
+    "player1": "Rafał",
+    "player2": "Grzegorz",
+    "score": "1:3",
+    "fast_legs_count": {
+      "Rafał": 0,
+      "Grzegorz": 0
+    },
+    "fast_legs": {
+      "Rafał": [],
+      "Grzegorz": []
+    },
+    "average": {
+      "Rafał": 47.33,
+      "Grzegorz": 46.54
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_rr_3_7MhQ_FU0P",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 4",
+    "player1": "Daniel",
+    "player2": "Mateusz",
+    "score": "1:3",
+    "fast_legs_count": {
+      "Daniel": 0,
+      "Mateusz": 0
+    },
+    "fast_legs": {
+      "Daniel": [],
+      "Mateusz": []
+    },
+    "average": {
+      "Daniel": 56.65,
+      "Mateusz": 60.79
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_rr_1_OvH6_xgGM",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 2",
+    "player1": "Tomek P",
+    "player2": "Miedziany",
+    "score": "2:3",
+    "fast_legs_count": {
+      "Tomek P": 0,
+      "Miedziany": 0
+    },
+    "fast_legs": {
+      "Tomek P": [],
+      "Miedziany": []
+    },
+    "average": {
+      "Tomek P": 49.98,
+      "Miedziany": 49.46
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_rr_0_L2kw_zhuo",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 1",
+    "player1": "Roman",
+    "player2": "Tomek G",
+    "score": "2:3",
+    "fast_legs_count": {
+      "Roman": 0,
+      "Tomek G": 0
+    },
+    "fast_legs": {
+      "Roman": [],
+      "Tomek G": []
+    },
+    "average": {
+      "Roman": 49.15,
+      "Tomek G": 49.61
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_rr_3_7MhQ_Z9WL",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 4",
+    "player1": "Mateusz",
+    "player2": "Dominik",
+    "score": "3:0",
+    "fast_legs_count": {
+      "Mateusz": 0,
+      "Dominik": 0
+    },
+    "fast_legs": {
+      "Mateusz": [],
+      "Dominik": []
+    },
+    "average": {
+      "Mateusz": 60.93,
+      "Dominik": 44.75
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_rr_2_WRzV_dmIx",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 3",
+    "player1": "Wojtek",
+    "player2": "Rafał",
+    "score": "3:2",
+    "fast_legs_count": {
+      "Wojtek": 0,
+      "Rafał": 0
+    },
+    "fast_legs": {
+      "Wojtek": [],
+      "Rafał": []
+    },
+    "average": {
+      "Wojtek": 47.73,
+      "Rafał": 49.09
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_rr_1_OvH6_gNFI",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 2",
+    "player1": "Miedziany",
+    "player2": "Lipka",
+    "score": "0:3",
+    "fast_legs_count": {
+      "Miedziany": 0,
+      "Lipka": 0
+    },
+    "fast_legs": {
+      "Miedziany": [],
+      "Lipka": []
+    },
+    "average": {
+      "Miedziany": 53.59,
+      "Lipka": 66.31
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_rr_0_MEPP_z3za",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 1",
+    "player1": "Waldemar",
+    "player2": "Tomi",
+    "score": "3:1",
+    "fast_legs_count": {
+      "Waldemar": 0,
+      "Tomi": 0
+    },
+    "fast_legs": {
+      "Waldemar": [],
+      "Tomi": []
+    },
+    "average": {
+      "Waldemar": 50.47,
+      "Tomi": 46.83
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_rr_2_8187_WRzV",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 3",
+    "player1": "Wojtek",
+    "player2": "Adrian",
+    "score": "3:0",
+    "fast_legs_count": {
+      "Wojtek": 0,
+      "Adrian": 0
+    },
+    "fast_legs": {
+      "Wojtek": [],
+      "Adrian": []
+    },
+    "average": {
+      "Wojtek": 54.33,
+      "Adrian": 51.32
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_rr_1_0MKy_xgGM",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 2",
+    "player1": "Tomek P",
+    "player2": "Tomek R",
+    "score": "3:0",
+    "fast_legs_count": {
+      "Tomek P": 0,
+      "Tomek R": 0
+    },
+    "fast_legs": {
+      "Tomek P": [],
+      "Tomek R": []
+    },
+    "average": {
+      "Tomek P": 52.43,
+      "Tomek R": 48.46
+    }
+  },
+  {
+    "tmid": "t_FdrX_9016_rr_3_FU0P_IcYt",
+    "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 4",
+    "player1": "Daniel",
+    "player2": "Hubert",
+    "score": "2:3",
+    "fast_legs_count": {
+      "Daniel": 0,
+      "Hubert": 0
+    },
+    "fast_legs": {
+      "Daniel": [],
+      "Hubert": []
+    },
+    "average": {
+      "Daniel": 55.51,
+      "Hubert": 54.25
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_t_2_k705_nA24",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Finał",
+    "player1": "Mateusz Pięta",
+    "player2": "Waldemar Kopacz",
+    "score": "3:1",
+    "fast_legs_count": {
+      "Mateusz Pięta": 1,
+      "Waldemar Kopacz": 0
+    },
+    "fast_legs": {
+      "Mateusz Pięta": [
+        15
+      ],
+      "Waldemar Kopacz": []
+    },
+    "average": {
+      "Mateusz Pięta": 64.73,
+      "Waldemar Kopacz": 53.1
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_t3_0_JkmO_f8GU",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Mecz o 3. miejsce",
+    "player1": "Tomasz Krzysztof",
+    "player2": "Krystian Sułek",
+    "score": "1:3",
+    "fast_legs_count": {
+      "Tomasz Krzysztof": 0,
+      "Krystian Sułek": 0
+    },
+    "fast_legs": {
+      "Tomasz Krzysztof": [],
+      "Krystian Sułek": []
+    },
+    "average": {
+      "Tomasz Krzysztof": 44.54,
+      "Krystian Sułek": 55.27
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_t_1_JkmO_nA24",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Półfinał",
+    "player1": "Mateusz Pięta",
+    "player2": "Tomasz Krzysztof",
+    "score": "3:0",
+    "fast_legs_count": {
+      "Mateusz Pięta": 0,
+      "Tomasz Krzysztof": 0
+    },
+    "fast_legs": {
+      "Mateusz Pięta": [],
+      "Tomasz Krzysztof": []
+    },
+    "average": {
+      "Mateusz Pięta": 64.41,
+      "Tomasz Krzysztof": 41.65
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_t_1_f8GU_k705",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Półfinał",
+    "player1": "Krystian Sułek",
+    "player2": "Waldemar Kopacz",
+    "score": "0:3",
+    "fast_legs_count": {
+      "Krystian Sułek": 0,
+      "Waldemar Kopacz": 0
+    },
+    "fast_legs": {
+      "Krystian Sułek": [],
+      "Waldemar Kopacz": []
+    },
+    "average": {
+      "Krystian Sułek": 43.34,
+      "Waldemar Kopacz": 51.24
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_t_0_k705_lAxI",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Top 8",
+    "player1": "Waldemar Kopacz",
+    "player2": "Roman Flasza",
+    "score": "3:1",
+    "fast_legs_count": {
+      "Waldemar Kopacz": 0,
+      "Roman Flasza": 0
+    },
+    "fast_legs": {
+      "Waldemar Kopacz": [],
+      "Roman Flasza": []
+    },
+    "average": {
+      "Waldemar Kopacz": 58.57,
+      "Roman Flasza": 39.68
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_t_0_JkmO_OCdz",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Top 8",
+    "player1": "Tomasz Krzysztof",
+    "player2": "Hubert Sułek",
+    "score": "3:2",
+    "fast_legs_count": {
+      "Tomasz Krzysztof": 0,
+      "Hubert Sułek": 0
+    },
+    "fast_legs": {
+      "Tomasz Krzysztof": [],
+      "Hubert Sułek": []
+    },
+    "average": {
+      "Tomasz Krzysztof": 46.05,
+      "Hubert Sułek": 38.98
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_t_0_f8GU_nkUD",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Top 8",
+    "player1": "Krystian Sułek",
+    "player2": "Maksymilian Grabarz",
+    "score": "3:0",
+    "fast_legs_count": {
+      "Krystian Sułek": 0,
+      "Maksymilian Grabarz": 0
+    },
+    "fast_legs": {
+      "Krystian Sułek": [],
+      "Maksymilian Grabarz": []
+    },
+    "average": {
+      "Krystian Sułek": 65.35,
+      "Maksymilian Grabarz": 42.13
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_t_0_jvzt_nA24",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Top 8",
+    "player1": "Mateusz Pięta",
+    "player2": "Mariusz Olchawa",
+    "score": "3:2",
+    "fast_legs_count": {
+      "Mateusz Pięta": 0,
+      "Mariusz Olchawa": 0
+    },
+    "fast_legs": {
+      "Mateusz Pięta": [],
+      "Mariusz Olchawa": []
+    },
+    "average": {
+      "Mateusz Pięta": 47.48,
+      "Mariusz Olchawa": 45.73
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_1_f8GU_lAxI",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 2",
+    "player1": "Roman Flasza",
+    "player2": "Krystian Sułek",
+    "score": "0:2",
+    "fast_legs_count": {
+      "Roman Flasza": 0,
+      "Krystian Sułek": 0
+    },
+    "fast_legs": {
+      "Roman Flasza": [],
+      "Krystian Sułek": []
+    },
+    "average": {
+      "Roman Flasza": 40.39,
+      "Krystian Sułek": 52.74
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_1_K6Br_qEOl",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 2",
+    "player1": "Tomi",
+    "player2": "Tomasz Gałek",
+    "score": "2:1",
+    "fast_legs_count": {
+      "Tomi": 0,
+      "Tomasz Gałek": 0
+    },
+    "fast_legs": {
+      "Tomi": [],
+      "Tomasz Gałek": []
+    },
+    "average": {
+      "Tomi": 43.03,
+      "Tomasz Gałek": 38.1
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_1_OPZb_f8GU",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 2",
+    "player1": "Tomasz Radecki",
+    "player2": "Krystian Sułek",
+    "score": "0:2",
+    "fast_legs_count": {
+      "Tomasz Radecki": 0,
+      "Krystian Sułek": 0
+    },
+    "fast_legs": {
+      "Tomasz Radecki": [],
+      "Krystian Sułek": []
+    },
+    "average": {
+      "Tomasz Radecki": 36.69,
+      "Krystian Sułek": 38.05
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_0_nA24_vGUR",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 1",
+    "player1": "Mateusz Pięta",
+    "player2": "Tomasz Pilecki",
+    "score": "2:1",
+    "fast_legs_count": {
+      "Mateusz Pięta": 0,
+      "Tomasz Pilecki": 0
+    },
+    "fast_legs": {
+      "Mateusz Pięta": [],
+      "Tomasz Pilecki": []
+    },
+    "average": {
+      "Mateusz Pięta": 50.33,
+      "Tomasz Pilecki": 44.53
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_1_JkmO_jvzt",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 2",
+    "player1": "Mariusz Olchawa",
+    "player2": "Tomasz Krzysztof",
+    "score": "1:2",
+    "fast_legs_count": {
+      "Mariusz Olchawa": 0,
+      "Tomasz Krzysztof": 0
+    },
+    "fast_legs": {
+      "Mariusz Olchawa": [],
+      "Tomasz Krzysztof": []
+    },
+    "average": {
+      "Mariusz Olchawa": 39.5,
+      "Tomasz Krzysztof": 41.19
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_1_lAxI_qEOl",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 2",
+    "player1": "Tomi",
+    "player2": "Roman Flasza",
+    "score": "0:2",
+    "fast_legs_count": {
+      "Tomi": 0,
+      "Roman Flasza": 0
+    },
+    "fast_legs": {
+      "Tomi": [],
+      "Roman Flasza": []
+    },
+    "average": {
+      "Tomi": 41.79,
+      "Roman Flasza": 51.83
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_0_PGMV_nkUD",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 1",
+    "player1": "Dominik Cierniak",
+    "player2": "Maksymilian Grabarz",
+    "score": "1:2",
+    "fast_legs_count": {
+      "Dominik Cierniak": 0,
+      "Maksymilian Grabarz": 0
+    },
+    "fast_legs": {
+      "Dominik Cierniak": [],
+      "Maksymilian Grabarz": []
+    },
+    "average": {
+      "Dominik Cierniak": 41.36,
+      "Maksymilian Grabarz": 38.86
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_0_OCdz_k705",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 1",
+    "player1": "Hubert Sułek",
+    "player2": "Waldemar Kopacz",
+    "score": "0:2",
+    "fast_legs_count": {
+      "Hubert Sułek": 0,
+      "Waldemar Kopacz": 0
+    },
+    "fast_legs": {
+      "Hubert Sułek": [],
+      "Waldemar Kopacz": []
+    },
+    "average": {
+      "Hubert Sułek": 39.26,
+      "Waldemar Kopacz": 43.57
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_1_JkmO_f8GU",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 2",
+    "player1": "Krystian Sułek",
+    "player2": "Tomasz Krzysztof",
+    "score": "2:0",
+    "fast_legs_count": {
+      "Krystian Sułek": 0,
+      "Tomasz Krzysztof": 0
+    },
+    "fast_legs": {
+      "Krystian Sułek": [],
+      "Tomasz Krzysztof": []
+    },
+    "average": {
+      "Krystian Sułek": 44.87,
+      "Tomasz Krzysztof": 42.68
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_1_K6Br_jvzt",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 2",
+    "player1": "Mariusz Olchawa",
+    "player2": "Tomasz Gałek",
+    "score": "2:1",
+    "fast_legs_count": {
+      "Mariusz Olchawa": 0,
+      "Tomasz Gałek": 0
+    },
+    "fast_legs": {
+      "Mariusz Olchawa": [],
+      "Tomasz Gałek": []
+    },
+    "average": {
+      "Mariusz Olchawa": 41.02,
+      "Tomasz Gałek": 43.84
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_0_nA24_nkUD",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 1",
+    "player1": "Mateusz Pięta",
+    "player2": "Maksymilian Grabarz",
+    "score": "2:0",
+    "fast_legs_count": {
+      "Mateusz Pięta": 0,
+      "Maksymilian Grabarz": 0
+    },
+    "fast_legs": {
+      "Mateusz Pięta": [],
+      "Maksymilian Grabarz": []
+    },
+    "average": {
+      "Mateusz Pięta": 62.62,
+      "Maksymilian Grabarz": 40.81
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_0_lno3_vGUR",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 1",
+    "player1": "Wojtek Flasza",
+    "player2": "Tomasz Pilecki",
+    "score": "0:2",
+    "fast_legs_count": {
+      "Wojtek Flasza": 0,
+      "Tomasz Pilecki": 0
+    },
+    "fast_legs": {
+      "Wojtek Flasza": [],
+      "Tomasz Pilecki": []
+    },
+    "average": {
+      "Wojtek Flasza": 34.95,
+      "Tomasz Pilecki": 45.55
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_1_OPZb_qEOl",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 2",
+    "player1": "Tomasz Radecki",
+    "player2": "Tomi",
+    "score": "0:2",
+    "fast_legs_count": {
+      "Tomasz Radecki": 0,
+      "Tomi": 0
+    },
+    "fast_legs": {
+      "Tomasz Radecki": [],
+      "Tomi": []
+    },
+    "average": {
+      "Tomasz Radecki": 37.53,
+      "Tomi": 50.95
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_0_OCdz_PGMV",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 1",
+    "player1": "Hubert Sułek",
+    "player2": "Dominik Cierniak",
+    "score": "2:0",
+    "fast_legs_count": {
+      "Hubert Sułek": 0,
+      "Dominik Cierniak": 0
+    },
+    "fast_legs": {
+      "Hubert Sułek": [],
+      "Dominik Cierniak": []
+    },
+    "average": {
+      "Hubert Sułek": 49.28,
+      "Dominik Cierniak": 41.4
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_0_k705_lno3",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 1",
+    "player1": "Wojtek Flasza",
+    "player2": "Waldemar Kopacz",
+    "score": "0:2",
+    "fast_legs_count": {
+      "Wojtek Flasza": 0,
+      "Waldemar Kopacz": 0
+    },
+    "fast_legs": {
+      "Wojtek Flasza": [],
+      "Waldemar Kopacz": []
+    },
+    "average": {
+      "Wojtek Flasza": 26.24,
+      "Waldemar Kopacz": 56.72
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_1_K6Br_lAxI",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 2",
+    "player1": "Roman Flasza",
+    "player2": "Tomasz Gałek",
+    "score": "2:1",
+    "fast_legs_count": {
+      "Roman Flasza": 0,
+      "Tomasz Gałek": 0
+    },
+    "fast_legs": {
+      "Roman Flasza": [],
+      "Tomasz Gałek": []
+    },
+    "average": {
+      "Roman Flasza": 54.26,
+      "Tomasz Gałek": 47.04
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_1_f8GU_jvzt",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 2",
+    "player1": "Mariusz Olchawa",
+    "player2": "Krystian Sułek",
+    "score": "1:2",
+    "fast_legs_count": {
+      "Mariusz Olchawa": 0,
+      "Krystian Sułek": 0
+    },
+    "fast_legs": {
+      "Mariusz Olchawa": [],
+      "Krystian Sułek": []
+    },
+    "average": {
+      "Mariusz Olchawa": 39.26,
+      "Krystian Sułek": 39.32
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_1_JkmO_qEOl",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 2",
+    "player1": "Tomi",
+    "player2": "Tomasz Krzysztof",
+    "score": "0:2",
+    "fast_legs_count": {
+      "Tomi": 0,
+      "Tomasz Krzysztof": 0
+    },
+    "fast_legs": {
+      "Tomi": [],
+      "Tomasz Krzysztof": []
+    },
+    "average": {
+      "Tomi": 49.05,
+      "Tomasz Krzysztof": 49.28
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_0_nkUD_vGUR",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 1",
+    "player1": "Maksymilian Grabarz",
+    "player2": "Tomasz Pilecki",
+    "score": "2:0",
+    "fast_legs_count": {
+      "Maksymilian Grabarz": 0,
+      "Tomasz Pilecki": 0
+    },
+    "fast_legs": {
+      "Maksymilian Grabarz": [],
+      "Tomasz Pilecki": []
+    },
+    "average": {
+      "Maksymilian Grabarz": 34.95,
+      "Tomasz Pilecki": 35.25
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_0_OCdz_lno3",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 1",
+    "player1": "Wojtek Flasza",
+    "player2": "Hubert Sułek",
+    "score": "1:2",
+    "fast_legs_count": {
+      "Wojtek Flasza": 0,
+      "Hubert Sułek": 0
+    },
+    "fast_legs": {
+      "Wojtek Flasza": [],
+      "Hubert Sułek": []
+    },
+    "average": {
+      "Wojtek Flasza": 33.97,
+      "Hubert Sułek": 44.03
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_1_jvzt_lAxI",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 2",
+    "player1": "Mariusz Olchawa",
+    "player2": "Roman Flasza",
+    "score": "2:1",
+    "fast_legs_count": {
+      "Mariusz Olchawa": 0,
+      "Roman Flasza": 0
+    },
+    "fast_legs": {
+      "Mariusz Olchawa": [],
+      "Roman Flasza": []
+    },
+    "average": {
+      "Mariusz Olchawa": 40.53,
+      "Roman Flasza": 44.55
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_0_lno3_nkUD",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 1",
+    "player1": "Wojtek Flasza",
+    "player2": "Maksymilian Grabarz",
+    "score": "0:2",
+    "fast_legs_count": {
+      "Wojtek Flasza": 0,
+      "Maksymilian Grabarz": 0
+    },
+    "fast_legs": {
+      "Wojtek Flasza": [],
+      "Maksymilian Grabarz": []
+    },
+    "average": {
+      "Wojtek Flasza": 36.88,
+      "Maksymilian Grabarz": 42.34
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_1_K6Br_OPZb",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 2",
+    "player1": "Tomasz Radecki",
+    "player2": "Tomasz Gałek",
+    "score": "1:2",
+    "fast_legs_count": {
+      "Tomasz Radecki": 0,
+      "Tomasz Gałek": 0
+    },
+    "fast_legs": {
+      "Tomasz Radecki": [],
+      "Tomasz Gałek": []
+    },
+    "average": {
+      "Tomasz Radecki": 36.87,
+      "Tomasz Gałek": 36.02
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_0_OCdz_nA24",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 1",
+    "player1": "Mateusz Pięta",
+    "player2": "Hubert Sułek",
+    "score": "2:1",
+    "fast_legs_count": {
+      "Mateusz Pięta": 0,
+      "Hubert Sułek": 0
+    },
+    "fast_legs": {
+      "Mateusz Pięta": [],
+      "Hubert Sułek": []
+    },
+    "average": {
+      "Mateusz Pięta": 44.53,
+      "Hubert Sułek": 49.88
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_1_JkmO_lAxI",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 2",
+    "player1": "Roman Flasza",
+    "player2": "Tomasz Krzysztof",
+    "score": "2:1",
+    "fast_legs_count": {
+      "Roman Flasza": 0,
+      "Tomasz Krzysztof": 0
+    },
+    "fast_legs": {
+      "Roman Flasza": [],
+      "Tomasz Krzysztof": []
+    },
+    "average": {
+      "Roman Flasza": 47.77,
+      "Tomasz Krzysztof": 45.2
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_0_PGMV_lno3",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 1",
+    "player1": "Wojtek Flasza",
+    "player2": "Dominik Cierniak",
+    "score": "2:0",
+    "fast_legs_count": {
+      "Wojtek Flasza": 0,
+      "Dominik Cierniak": 0
+    },
+    "fast_legs": {
+      "Wojtek Flasza": [],
+      "Dominik Cierniak": []
+    },
+    "average": {
+      "Wojtek Flasza": 38.76,
+      "Dominik Cierniak": 36.85
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_1_jvzt_qEOl",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 2",
+    "player1": "Mariusz Olchawa",
+    "player2": "Tomi",
+    "score": "2:1",
+    "fast_legs_count": {
+      "Mariusz Olchawa": 0,
+      "Tomi": 0
+    },
+    "fast_legs": {
+      "Mariusz Olchawa": [],
+      "Tomi": []
+    },
+    "average": {
+      "Mariusz Olchawa": 39.21,
+      "Tomi": 38.38
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_0_OCdz_vGUR",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 1",
+    "player1": "Hubert Sułek",
+    "player2": "Tomasz Pilecki",
+    "score": "2:0",
+    "fast_legs_count": {
+      "Hubert Sułek": 0,
+      "Tomasz Pilecki": 0
+    },
+    "fast_legs": {
+      "Hubert Sułek": [],
+      "Tomasz Pilecki": []
+    },
+    "average": {
+      "Hubert Sułek": 42.34,
+      "Tomasz Pilecki": 40.21
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_1_OPZb_lAxI",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 2",
+    "player1": "Tomasz Radecki",
+    "player2": "Roman Flasza",
+    "score": "1:2",
+    "fast_legs_count": {
+      "Tomasz Radecki": 0,
+      "Roman Flasza": 0
+    },
+    "fast_legs": {
+      "Tomasz Radecki": [],
+      "Roman Flasza": []
+    },
+    "average": {
+      "Tomasz Radecki": 39.85,
+      "Roman Flasza": 43.36
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_0_PGMV_k705",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 1",
+    "player1": "Dominik Cierniak",
+    "player2": "Waldemar Kopacz",
+    "score": "0:2",
+    "fast_legs_count": {
+      "Dominik Cierniak": 0,
+      "Waldemar Kopacz": 0
+    },
+    "fast_legs": {
+      "Dominik Cierniak": [],
+      "Waldemar Kopacz": []
+    },
+    "average": {
+      "Dominik Cierniak": 37.0,
+      "Waldemar Kopacz": 51.83
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_0_lno3_nA24",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 1",
+    "player1": "Wojtek Flasza",
+    "player2": "Mateusz Pięta",
+    "score": "1:2",
+    "fast_legs_count": {
+      "Wojtek Flasza": 0,
+      "Mateusz Pięta": 0
+    },
+    "fast_legs": {
+      "Wojtek Flasza": [],
+      "Mateusz Pięta": []
+    },
+    "average": {
+      "Wojtek Flasza": 38.14,
+      "Mateusz Pięta": 46.36
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_1_JkmO_K6Br",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 2",
+    "player1": "Tomasz Gałek",
+    "player2": "Tomasz Krzysztof",
+    "score": "0:2",
+    "fast_legs_count": {
+      "Tomasz Gałek": 0,
+      "Tomasz Krzysztof": 0
+    },
+    "fast_legs": {
+      "Tomasz Gałek": [],
+      "Tomasz Krzysztof": []
+    },
+    "average": {
+      "Tomasz Gałek": 29.38,
+      "Tomasz Krzysztof": 46.25
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_0_k705_vGUR",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 1",
+    "player1": "Waldemar Kopacz",
+    "player2": "Tomasz Pilecki",
+    "score": "0:2",
+    "fast_legs_count": {
+      "Waldemar Kopacz": 0,
+      "Tomasz Pilecki": 0
+    },
+    "fast_legs": {
+      "Waldemar Kopacz": [],
+      "Tomasz Pilecki": []
+    },
+    "average": {
+      "Waldemar Kopacz": 55.82,
+      "Tomasz Pilecki": 60.12
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_0_OCdz_nkUD",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 1",
+    "player1": "Hubert Sułek",
+    "player2": "Maksymilian Grabarz",
+    "score": "2:0",
+    "fast_legs_count": {
+      "Hubert Sułek": 0,
+      "Maksymilian Grabarz": 0
+    },
+    "fast_legs": {
+      "Hubert Sułek": [],
+      "Maksymilian Grabarz": []
+    },
+    "average": {
+      "Hubert Sułek": 50.95,
+      "Maksymilian Grabarz": 41.16
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_1_OPZb_jvzt",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 2",
+    "player1": "Mariusz Olchawa",
+    "player2": "Tomasz Radecki",
+    "score": "1:2",
+    "fast_legs_count": {
+      "Mariusz Olchawa": 0,
+      "Tomasz Radecki": 0
+    },
+    "fast_legs": {
+      "Mariusz Olchawa": [],
+      "Tomasz Radecki": []
+    },
+    "average": {
+      "Mariusz Olchawa": 38.36,
+      "Tomasz Radecki": 37.64
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_1_K6Br_f8GU",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 2",
+    "player1": "Krystian Sułek",
+    "player2": "Tomasz Gałek",
+    "score": "1:2",
+    "fast_legs_count": {
+      "Krystian Sułek": 0,
+      "Tomasz Gałek": 0
+    },
+    "fast_legs": {
+      "Krystian Sułek": [],
+      "Tomasz Gałek": []
+    },
+    "average": {
+      "Krystian Sułek": 48.89,
+      "Tomasz Gałek": 47.32
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_0_k705_nA24",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 1",
+    "player1": "Mateusz Pięta",
+    "player2": "Waldemar Kopacz",
+    "score": "0:2",
+    "fast_legs_count": {
+      "Mateusz Pięta": 0,
+      "Waldemar Kopacz": 0
+    },
+    "fast_legs": {
+      "Mateusz Pięta": [],
+      "Waldemar Kopacz": []
+    },
+    "average": {
+      "Mateusz Pięta": 54.44,
+      "Waldemar Kopacz": 55.67
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_0_PGMV_vGUR",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 1",
+    "player1": "Dominik Cierniak",
+    "player2": "Tomasz Pilecki",
+    "score": "0:2",
+    "fast_legs_count": {
+      "Dominik Cierniak": 0,
+      "Tomasz Pilecki": 0
+    },
+    "fast_legs": {
+      "Dominik Cierniak": [],
+      "Tomasz Pilecki": []
+    },
+    "average": {
+      "Dominik Cierniak": 34.85,
+      "Tomasz Pilecki": 36.22
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_0_k705_nkUD",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 1",
+    "player1": "Maksymilian Grabarz",
+    "player2": "Waldemar Kopacz",
+    "score": "2:1",
+    "fast_legs_count": {
+      "Maksymilian Grabarz": 0,
+      "Waldemar Kopacz": 0
+    },
+    "fast_legs": {
+      "Maksymilian Grabarz": [],
+      "Waldemar Kopacz": []
+    },
+    "average": {
+      "Maksymilian Grabarz": 45.34,
+      "Waldemar Kopacz": 55.71
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_1_f8GU_qEOl",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 2",
+    "player1": "Tomi",
+    "player2": "Krystian Sułek",
+    "score": "0:2",
+    "fast_legs_count": {
+      "Tomi": 0,
+      "Krystian Sułek": 0
+    },
+    "fast_legs": {
+      "Tomi": [],
+      "Krystian Sułek": []
+    },
+    "average": {
+      "Tomi": 49.79,
+      "Krystian Sułek": 50.95
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_1_JkmO_OPZb",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 2",
+    "player1": "Tomasz Radecki",
+    "player2": "Tomasz Krzysztof",
+    "score": "1:2",
+    "fast_legs_count": {
+      "Tomasz Radecki": 0,
+      "Tomasz Krzysztof": 0
+    },
+    "fast_legs": {
+      "Tomasz Radecki": [],
+      "Tomasz Krzysztof": []
+    },
+    "average": {
+      "Tomasz Radecki": 36.4,
+      "Tomasz Krzysztof": 35.5
+    }
+  },
+  {
+    "tmid": "t_b8qK_8829_rr_0_PGMV_nA24",
+    "tournament": "Superpuchar Klubu 3/5 — Jesień 2026",
+    "category": "superpuchar",
+    "title": "Tomi dart club jeśen 2026 Superpuchar 3/5 Grupa 1",
+    "player1": "Mateusz Pięta",
+    "player2": "Dominik Cierniak",
+    "score": "2:0",
+    "fast_legs_count": {
+      "Mateusz Pięta": 0,
+      "Dominik Cierniak": 0
+    },
+    "fast_legs": {
+      "Mateusz Pięta": [],
+      "Dominik Cierniak": []
+    },
+    "average": {
+      "Mateusz Pięta": 56.72,
+      "Dominik Cierniak": 41.12
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_t3_0_j91a_vzRP",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Mecz o 3. miejsce",
+    "player1": "Wiktor Swięch",
+    "player2": "Mateusz Pięta",
+    "score": "1:3",
+    "fast_legs_count": {
+      "Wiktor Swięch": 0,
+      "Mateusz Pięta": 1
+    },
+    "fast_legs": {
+      "Wiktor Swięch": [],
+      "Mateusz Pięta": [
+        18
+      ]
+    },
+    "average": {
+      "Wiktor Swięch": 46.52,
+      "Mateusz Pięta": 56.26
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_t_2_1GH8_BMvx",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Finał",
+    "player1": "Grzegorz Mularz",
+    "player2": "Waldemar Kopacz",
+    "score": "1:3",
+    "fast_legs_count": {
+      "Grzegorz Mularz": 0,
+      "Waldemar Kopacz": 1
+    },
+    "fast_legs": {
+      "Grzegorz Mularz": [],
+      "Waldemar Kopacz": [
+        16
+      ]
+    },
+    "average": {
+      "Grzegorz Mularz": 50.62,
+      "Waldemar Kopacz": 53.97
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_t_1_BMvx_j91a",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Półfinał",
+    "player1": "Waldemar Kopacz",
+    "player2": "Mateusz Pięta",
+    "score": "3:2",
+    "fast_legs_count": {
+      "Waldemar Kopacz": 0,
+      "Mateusz Pięta": 0
+    },
+    "fast_legs": {
+      "Waldemar Kopacz": [],
+      "Mateusz Pięta": []
+    },
+    "average": {
+      "Waldemar Kopacz": 52.75,
+      "Mateusz Pięta": 48.06
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_t_1_1GH8_vzRP",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Półfinał",
+    "player1": "Grzegorz Mularz",
+    "player2": "Wiktor Swięch",
+    "score": "3:0",
+    "fast_legs_count": {
+      "Grzegorz Mularz": 0,
+      "Wiktor Swięch": 0
+    },
+    "fast_legs": {
+      "Grzegorz Mularz": [],
+      "Wiktor Swięch": []
+    },
+    "average": {
+      "Grzegorz Mularz": 56.36,
+      "Wiktor Swięch": 47.32
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_t_0_BMvx_LD69",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Top 8",
+    "player1": "Waldemar Kopacz",
+    "player2": "Krystian Heród",
+    "score": "3:0",
+    "fast_legs_count": {
+      "Waldemar Kopacz": 0,
+      "Krystian Heród": 0
+    },
+    "fast_legs": {
+      "Waldemar Kopacz": [],
+      "Krystian Heród": []
+    },
+    "average": {
+      "Waldemar Kopacz": 53.05,
+      "Krystian Heród": 31.17
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_t_0_bQg3_vzRP",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Top 8",
+    "player1": "Wiktor Swięch",
+    "player2": "Adrian Ochel",
+    "score": "3:2",
+    "fast_legs_count": {
+      "Wiktor Swięch": 0,
+      "Adrian Ochel": 0
+    },
+    "fast_legs": {
+      "Wiktor Swięch": [],
+      "Adrian Ochel": []
+    },
+    "average": {
+      "Wiktor Swięch": 47.32,
+      "Adrian Ochel": 48.63
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_t_0_QVZ2_j91a",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Top 8",
+    "player1": "Mateusz Pięta",
+    "player2": "Szymon Put",
+    "score": "3:0",
+    "fast_legs_count": {
+      "Mateusz Pięta": 0,
+      "Szymon Put": 0
+    },
+    "fast_legs": {
+      "Mateusz Pięta": [],
+      "Szymon Put": []
+    },
+    "average": {
+      "Mateusz Pięta": 54.33,
+      "Szymon Put": 36.74
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_t_0_1GH8_GE8V",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Top 8",
+    "player1": "Hubert Sułek",
+    "player2": "Grzegorz Mularz",
+    "score": "2:3",
+    "fast_legs_count": {
+      "Hubert Sułek": 1,
+      "Grzegorz Mularz": 0
+    },
+    "fast_legs": {
+      "Hubert Sułek": [
+        18
+      ],
+      "Grzegorz Mularz": []
+    },
+    "average": {
+      "Hubert Sułek": 46.11,
+      "Grzegorz Mularz": 42.02
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_1_EYqX_ppGu",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 2",
+    "player1": "Dominik Cierniak",
+    "player2": "Tomi",
+    "score": "2:3",
+    "fast_legs_count": {
+      "Dominik Cierniak": 0,
+      "Tomi": 0
+    },
+    "fast_legs": {
+      "Dominik Cierniak": [],
+      "Tomi": []
+    },
+    "average": {
+      "Dominik Cierniak": 40.51,
+      "Tomi": 45.39
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_2_j91a_vOyd",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 3",
+    "player1": "Tomasz Pilecki",
+    "player2": "Mateusz Pięta",
+    "score": "0:3",
+    "fast_legs_count": {
+      "Tomasz Pilecki": 0,
+      "Mateusz Pięta": 0
+    },
+    "fast_legs": {
+      "Tomasz Pilecki": [],
+      "Mateusz Pięta": []
+    },
+    "average": {
+      "Tomasz Pilecki": 58.79,
+      "Mateusz Pięta": 58.56
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_1_BMvx_DF6c",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 2",
+    "player1": "Waldemar Kopacz",
+    "player2": "Mateusz Migdał",
+    "score": "3:0",
+    "fast_legs_count": {
+      "Waldemar Kopacz": 0,
+      "Mateusz Migdał": 0
+    },
+    "fast_legs": {
+      "Waldemar Kopacz": [],
+      "Mateusz Migdał": []
+    },
+    "average": {
+      "Waldemar Kopacz": 47.97,
+      "Mateusz Migdał": 32.97
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_2_9OGQ_vOyd",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 3",
+    "player1": "Tomasz Pilecki",
+    "player2": "Miedziany",
+    "score": "0:3",
+    "fast_legs_count": {
+      "Tomasz Pilecki": 0,
+      "Miedziany": 0
+    },
+    "fast_legs": {
+      "Tomasz Pilecki": [],
+      "Miedziany": []
+    },
+    "average": {
+      "Tomasz Pilecki": 48.0,
+      "Miedziany": 50.1
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_2_S5eJ_j91a",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 3",
+    "player1": "Maksymilian Grabarz",
+    "player2": "Mateusz Pięta",
+    "score": "0:3",
+    "fast_legs_count": {
+      "Maksymilian Grabarz": 0,
+      "Mateusz Pięta": 0
+    },
+    "fast_legs": {
+      "Maksymilian Grabarz": [],
+      "Mateusz Pięta": []
+    },
+    "average": {
+      "Maksymilian Grabarz": 31.9,
+      "Mateusz Pięta": 50.66
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_0_GE8V_QVZ2",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 1",
+    "player1": "Szymon Put",
+    "player2": "Hubert Sułek",
+    "score": "0:3",
+    "fast_legs_count": {
+      "Szymon Put": 0,
+      "Hubert Sułek": 0
+    },
+    "fast_legs": {
+      "Szymon Put": [],
+      "Hubert Sułek": []
+    },
+    "average": {
+      "Szymon Put": 35.42,
+      "Hubert Sułek": 49.01
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_1_bQg3_ppGu",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 2",
+    "player1": "Adrian Ochel",
+    "player2": "Tomi",
+    "score": "3:2",
+    "fast_legs_count": {
+      "Adrian Ochel": 0,
+      "Tomi": 0
+    },
+    "fast_legs": {
+      "Adrian Ochel": [],
+      "Tomi": []
+    },
+    "average": {
+      "Adrian Ochel": 47.88,
+      "Tomi": 44.06
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_1_BMvx_EYqX",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 2",
+    "player1": "Waldemar Kopacz",
+    "player2": "Dominik Cierniak",
+    "score": "3:0",
+    "fast_legs_count": {
+      "Waldemar Kopacz": 0,
+      "Dominik Cierniak": 0
+    },
+    "fast_legs": {
+      "Waldemar Kopacz": [],
+      "Dominik Cierniak": []
+    },
+    "average": {
+      "Waldemar Kopacz": 53.68,
+      "Dominik Cierniak": 41.79
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_2_1GH8_S5eJ",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 3",
+    "player1": "Maksymilian Grabarz",
+    "player2": "Grzegorz Mularz",
+    "score": "0:3",
+    "fast_legs_count": {
+      "Maksymilian Grabarz": 0,
+      "Grzegorz Mularz": 0
+    },
+    "fast_legs": {
+      "Maksymilian Grabarz": [],
+      "Grzegorz Mularz": []
+    },
+    "average": {
+      "Maksymilian Grabarz": 44.4,
+      "Grzegorz Mularz": 58.56
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_3_FNTu_vzRP",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 4",
+    "player1": "Krystian Krzywy",
+    "player2": "Wiktor Swięch",
+    "score": "2:3",
+    "fast_legs_count": {
+      "Krystian Krzywy": 0,
+      "Wiktor Swięch": 0
+    },
+    "fast_legs": {
+      "Krystian Krzywy": [],
+      "Wiktor Swięch": []
+    },
+    "average": {
+      "Krystian Krzywy": 33.56,
+      "Wiktor Swięch": 40.06
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_0_GE8V_PpQ3",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 1",
+    "player1": "Tomasz G",
+    "player2": "Hubert Sułek",
+    "score": "0:3",
+    "fast_legs_count": {
+      "Tomasz G": 0,
+      "Hubert Sułek": 0
+    },
+    "fast_legs": {
+      "Tomasz G": [],
+      "Hubert Sułek": []
+    },
+    "average": {
+      "Tomasz G": 39.24,
+      "Hubert Sułek": 51.83
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_1_DF6c_EYqX",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 2",
+    "player1": "Dominik Cierniak",
+    "player2": "Mateusz Migdał",
+    "score": "3:0",
+    "fast_legs_count": {
+      "Dominik Cierniak": 0,
+      "Mateusz Migdał": 0
+    },
+    "fast_legs": {
+      "Dominik Cierniak": [],
+      "Mateusz Migdał": []
+    },
+    "average": {
+      "Dominik Cierniak": 44.64,
+      "Mateusz Migdał": 36.64
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_0_NCMu_QVZ2",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 1",
+    "player1": "Szymon Put",
+    "player2": "Bartosz Kowalinski",
+    "score": "3:0",
+    "fast_legs_count": {
+      "Szymon Put": 0,
+      "Bartosz Kowalinski": 0
+    },
+    "fast_legs": {
+      "Szymon Put": [],
+      "Bartosz Kowalinski": []
+    },
+    "average": {
+      "Szymon Put": 40.62,
+      "Bartosz Kowalinski": 31.33
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_3_108l_LD69",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 4",
+    "player1": "Krystian Heród",
+    "player2": "Michał Kowalinski",
+    "score": "3:0",
+    "fast_legs_count": {
+      "Krystian Heród": 0,
+      "Michał Kowalinski": 0
+    },
+    "fast_legs": {
+      "Krystian Heród": [],
+      "Michał Kowalinski": []
+    },
+    "average": {
+      "Krystian Heród": 54.99,
+      "Michał Kowalinski": 32.96
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_2_9OGQ_j91a",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 3",
+    "player1": "Miedziany",
+    "player2": "Mateusz Pięta",
+    "score": "2:3",
+    "fast_legs_count": {
+      "Miedziany": 0,
+      "Mateusz Pięta": 0
+    },
+    "fast_legs": {
+      "Miedziany": [],
+      "Mateusz Pięta": []
+    },
+    "average": {
+      "Miedziany": 50.63,
+      "Mateusz Pięta": 50.29
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_1_DF6c_bQg3",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 2",
+    "player1": "Adrian Ochel",
+    "player2": "Mateusz Migdał",
+    "score": "3:0",
+    "fast_legs_count": {
+      "Adrian Ochel": 0,
+      "Mateusz Migdał": 0
+    },
+    "fast_legs": {
+      "Adrian Ochel": [],
+      "Mateusz Migdał": []
+    },
+    "average": {
+      "Adrian Ochel": 44.64,
+      "Mateusz Migdał": 22.88
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_0_PpQ3_snZO",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 1",
+    "player1": "Tomasz G",
+    "player2": "Roman Flasza",
+    "score": "3:1",
+    "fast_legs_count": {
+      "Tomasz G": 0,
+      "Roman Flasza": 0
+    },
+    "fast_legs": {
+      "Tomasz G": [],
+      "Roman Flasza": []
+    },
+    "average": {
+      "Tomasz G": 46.76,
+      "Roman Flasza": 45.81
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_3_108l_FNTu",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 4",
+    "player1": "Krystian Krzywy",
+    "player2": "Michał Kowalinski",
+    "score": "3:1",
+    "fast_legs_count": {
+      "Krystian Krzywy": 0,
+      "Michał Kowalinski": 0
+    },
+    "fast_legs": {
+      "Krystian Krzywy": [],
+      "Michał Kowalinski": []
+    },
+    "average": {
+      "Krystian Krzywy": 44.19,
+      "Michał Kowalinski": 37.92
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_2_1GH8_j91a",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 3",
+    "player1": "Grzegorz Mularz",
+    "player2": "Mateusz Pięta",
+    "score": "0:3",
+    "fast_legs_count": {
+      "Grzegorz Mularz": 0,
+      "Mateusz Pięta": 0
+    },
+    "fast_legs": {
+      "Grzegorz Mularz": [],
+      "Mateusz Pięta": []
+    },
+    "average": {
+      "Grzegorz Mularz": 49.96,
+      "Mateusz Pięta": 53.68
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_1_BMvx_ppGu",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 2",
+    "player1": "Waldemar Kopacz",
+    "player2": "Tomi",
+    "score": "2:3",
+    "fast_legs_count": {
+      "Waldemar Kopacz": 0,
+      "Tomi": 0
+    },
+    "fast_legs": {
+      "Waldemar Kopacz": [],
+      "Tomi": []
+    },
+    "average": {
+      "Waldemar Kopacz": 51.48,
+      "Tomi": 46.43
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_2_1GH8_vOyd",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 3",
+    "player1": "Tomasz Pilecki",
+    "player2": "Grzegorz Mularz",
+    "score": "0:3",
+    "fast_legs_count": {
+      "Tomasz Pilecki": 0,
+      "Grzegorz Mularz": 0
+    },
+    "fast_legs": {
+      "Tomasz Pilecki": [],
+      "Grzegorz Mularz": []
+    },
+    "average": {
+      "Tomasz Pilecki": 44.54,
+      "Grzegorz Mularz": 55.67
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_3_FNTu_LD69",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 4",
+    "player1": "Krystian Heród",
+    "player2": "Krystian Krzywy",
+    "score": "3:0",
+    "fast_legs_count": {
+      "Krystian Heród": 0,
+      "Krystian Krzywy": 0
+    },
+    "fast_legs": {
+      "Krystian Heród": [],
+      "Krystian Krzywy": []
+    },
+    "average": {
+      "Krystian Heród": 45.55,
+      "Krystian Krzywy": 30.79
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_0_QVZ2_snZO",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 1",
+    "player1": "Szymon Put",
+    "player2": "Roman Flasza",
+    "score": "1:3",
+    "fast_legs_count": {
+      "Szymon Put": 0,
+      "Roman Flasza": 0
+    },
+    "fast_legs": {
+      "Szymon Put": [],
+      "Roman Flasza": []
+    },
+    "average": {
+      "Szymon Put": 40.01,
+      "Roman Flasza": 42.3
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_0_NCMu_PpQ3",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 1",
+    "player1": "Tomasz G",
+    "player2": "Bartosz Kowalinski",
+    "score": "3:0",
+    "fast_legs_count": {
+      "Tomasz G": 0,
+      "Bartosz Kowalinski": 0
+    },
+    "fast_legs": {
+      "Tomasz G": [],
+      "Bartosz Kowalinski": []
+    },
+    "average": {
+      "Tomasz G": 41.75,
+      "Bartosz Kowalinski": 38.91
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_2_9OGQ_S5eJ",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 3",
+    "player1": "Maksymilian Grabarz",
+    "player2": "Miedziany",
+    "score": "0:3",
+    "fast_legs_count": {
+      "Maksymilian Grabarz": 0,
+      "Miedziany": 0
+    },
+    "fast_legs": {
+      "Maksymilian Grabarz": [],
+      "Miedziany": []
+    },
+    "average": {
+      "Maksymilian Grabarz": 34.42,
+      "Miedziany": 48.48
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_0_GE8V_NCMu",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 1",
+    "player1": "Bartosz Kowalinski",
+    "player2": "Hubert Sułek",
+    "score": "0:3",
+    "fast_legs_count": {
+      "Bartosz Kowalinski": 0,
+      "Hubert Sułek": 0
+    },
+    "fast_legs": {
+      "Bartosz Kowalinski": [],
+      "Hubert Sułek": []
+    },
+    "average": {
+      "Bartosz Kowalinski": 14.81,
+      "Hubert Sułek": 57.08
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_3_LD69_vzRP",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 4",
+    "player1": "Krystian Heród",
+    "player2": "Wiktor Swięch",
+    "score": "2:3",
+    "fast_legs_count": {
+      "Krystian Heród": 0,
+      "Wiktor Swięch": 0
+    },
+    "fast_legs": {
+      "Krystian Heród": [],
+      "Wiktor Swięch": []
+    },
+    "average": {
+      "Krystian Heród": 40.93,
+      "Wiktor Swięch": 47.11
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_1_EYqX_bQg3",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 2",
+    "player1": "Adrian Ochel",
+    "player2": "Dominik Cierniak",
+    "score": "3:1",
+    "fast_legs_count": {
+      "Adrian Ochel": 0,
+      "Dominik Cierniak": 0
+    },
+    "fast_legs": {
+      "Adrian Ochel": [],
+      "Dominik Cierniak": []
+    },
+    "average": {
+      "Adrian Ochel": 46.26,
+      "Dominik Cierniak": 36.71
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_0_PpQ3_QVZ2",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 1",
+    "player1": "Tomasz G",
+    "player2": "Szymon Put",
+    "score": "3:2",
+    "fast_legs_count": {
+      "Tomasz G": 0,
+      "Szymon Put": 0
+    },
+    "fast_legs": {
+      "Tomasz G": [],
+      "Szymon Put": []
+    },
+    "average": {
+      "Tomasz G": 44.39,
+      "Szymon Put": 41.04
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_1_DF6c_ppGu",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 2",
+    "player1": "Tomi",
+    "player2": "Mateusz Migdał",
+    "score": "3:0",
+    "fast_legs_count": {
+      "Tomi": 0,
+      "Mateusz Migdał": 0
+    },
+    "fast_legs": {
+      "Tomi": [],
+      "Mateusz Migdał": []
+    },
+    "average": {
+      "Tomi": 41.69,
+      "Mateusz Migdał": 20.33
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_2_1GH8_9OGQ",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 3",
+    "player1": "Miedziany",
+    "player2": "Grzegorz Mularz",
+    "score": "1:3",
+    "fast_legs_count": {
+      "Miedziany": 0,
+      "Grzegorz Mularz": 0
+    },
+    "fast_legs": {
+      "Miedziany": [],
+      "Grzegorz Mularz": []
+    },
+    "average": {
+      "Miedziany": 43.33,
+      "Grzegorz Mularz": 43.84
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_2_S5eJ_vOyd",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 3",
+    "player1": "Maksymilian Grabarz",
+    "player2": "Tomasz Pilecki",
+    "score": "0:3",
+    "fast_legs_count": {
+      "Maksymilian Grabarz": 0,
+      "Tomasz Pilecki": 0
+    },
+    "fast_legs": {
+      "Maksymilian Grabarz": [],
+      "Tomasz Pilecki": []
+    },
+    "average": {
+      "Maksymilian Grabarz": 37.13,
+      "Tomasz Pilecki": 46.18
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_3_108l_vzRP",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 4",
+    "player1": "Wiktor Swięch",
+    "player2": "Michał Kowalinski",
+    "score": "3:1",
+    "fast_legs_count": {
+      "Wiktor Swięch": 0,
+      "Michał Kowalinski": 0
+    },
+    "fast_legs": {
+      "Wiktor Swięch": [],
+      "Michał Kowalinski": []
+    },
+    "average": {
+      "Wiktor Swięch": 46.53,
+      "Michał Kowalinski": 43.71
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_1_BMvx_bQg3",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 2",
+    "player1": "Adrian Ochel",
+    "player2": "Waldemara Kopacz",
+    "score": "1:3",
+    "fast_legs_count": {
+      "Adrian Ochel": 0,
+      "Waldemara Kopacz": 0
+    },
+    "fast_legs": {
+      "Adrian Ochel": [],
+      "Waldemara Kopacz": []
+    },
+    "average": {
+      "Adrian Ochel": 47.19,
+      "Waldemara Kopacz": 56.65
+    }
+  },
+  {
+    "tmid": "t_6SVj_9907_rr_0_GE8V_snZO",
+    "tournament": "Szerszeń Cup 4/5 — Jesień 2026",
+    "category": "szerszen_cup",
+    "title": "Tomi Dart Club Szerszeń Cup 4z5 Jesień 2026 DI/DO Grupa 1",
+    "player1": "Roman Flasza",
+    "player2": "Hubert Sułek",
+    "score": "2:3",
+    "fast_legs_count": {
+      "Roman Flasza": 0,
+      "Hubert Sułek": 0
+    },
+    "fast_legs": {
+      "Roman Flasza": [],
+      "Hubert Sułek": []
+    },
+    "average": {
+      "Roman Flasza": 49.22,
+      "Hubert Sułek": 44.96
+    }
   }
 ]
