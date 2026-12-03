@@ -3612,19 +3612,19 @@
     "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
     "category": "szerszen_cup",
     "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Finał",
-    "player1": "Mateusz",
+    "player1": "Mateusz Pi?ta",
     "player2": "Lipka",
     "score": "3:4",
     "fast_legs_count": {
-      "Mateusz": 0,
+      "Mateusz Pi?ta": 0,
       "Lipka": 0
     },
     "fast_legs": {
-      "Mateusz": [],
+      "Mateusz Pi?ta": [],
       "Lipka": []
     },
     "average": {
-      "Mateusz": 57.48,
+      "Mateusz Pi?ta": 57.48,
       "Lipka": 61.22
     }
   },
@@ -3634,21 +3634,21 @@
     "category": "szerszen_cup",
     "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Półfinał",
     "player1": "Waldemar",
-    "player2": "Mateusz",
+    "player2": "Mateusz Pi?ta",
     "score": "0:3",
     "fast_legs_count": {
       "Waldemar": 0,
-      "Mateusz": 1
+      "Mateusz Pi?ta": 1
     },
     "fast_legs": {
       "Waldemar": [],
-      "Mateusz": [
+      "Mateusz Pi?ta": [
         15
       ]
     },
     "average": {
       "Waldemar": 58.3,
-      "Mateusz": 71.57
+      "Mateusz Pi?ta": 71.57
     }
   },
   {
@@ -3677,19 +3677,19 @@
     "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
     "category": "szerszen_cup",
     "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Top 8",
-    "player1": "Mateusz",
+    "player1": "Mateusz Pi?ta",
     "player2": "Miedziany",
     "score": "3:2",
     "fast_legs_count": {
-      "Mateusz": 0,
+      "Mateusz Pi?ta": 0,
       "Miedziany": 0
     },
     "fast_legs": {
-      "Mateusz": [],
+      "Mateusz Pi?ta": [],
       "Miedziany": []
     },
     "average": {
-      "Mateusz": 50.36,
+      "Mateusz Pi?ta": 50.36,
       "Miedziany": 50.7
     }
   },
@@ -3720,19 +3720,19 @@
     "category": "szerszen_cup",
     "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Top 8",
     "player1": "Lipka",
-    "player2": "Hubert",
+    "player2": "Hubert Sułek",
     "score": "3:2",
     "fast_legs_count": {
       "Lipka": 0,
-      "Hubert": 0
+      "Hubert Sułek": 0
     },
     "fast_legs": {
       "Lipka": [],
-      "Hubert": []
+      "Hubert Sułek": []
     },
     "average": {
       "Lipka": 59.43,
-      "Hubert": 53.42
+      "Hubert Sułek": 53.42
     }
   },
   {
@@ -3782,19 +3782,19 @@
     "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
     "category": "szerszen_cup",
     "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 3",
-    "player1": "Adrian",
+    "player1": "Adrian Ochel",
     "player2": "Rafał",
     "score": "3:2",
     "fast_legs_count": {
-      "Adrian": 0,
+      "Adrian Ochel": 0,
       "Rafał": 0
     },
     "fast_legs": {
-      "Adrian": [],
+      "Adrian Ochel": [],
       "Rafał": []
     },
     "average": {
-      "Adrian": 51.6,
+      "Adrian Ochel": 51.6,
       "Rafał": 52.29
     }
   },
@@ -3803,19 +3803,19 @@
     "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
     "category": "szerszen_cup",
     "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 1",
-    "player1": "Roman",
+    "player1": "Roman Flasza",
     "player2": "Tomi",
     "score": "3:0",
     "fast_legs_count": {
-      "Roman": 0,
+      "Roman Flasza": 0,
       "Tomi": 0
     },
     "fast_legs": {
-      "Roman": [],
+      "Roman Flasza": [],
       "Tomi": []
     },
     "average": {
-      "Roman": 40.99,
+      "Roman Flasza": 40.99,
       "Tomi": 41.14
     }
   },
@@ -3866,20 +3866,20 @@
     "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
     "category": "szerszen_cup",
     "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 4",
-    "player1": "Hubert",
-    "player2": "Mateusz",
+    "player1": "Hubert Sułek",
+    "player2": "Mateusz Pi?ta",
     "score": "2:3",
     "fast_legs_count": {
-      "Hubert": 0,
-      "Mateusz": 0
+      "Hubert Sułek": 0,
+      "Mateusz Pi?ta": 0
     },
     "fast_legs": {
-      "Hubert": [],
-      "Mateusz": []
+      "Hubert Sułek": [],
+      "Mateusz Pi?ta": []
     },
     "average": {
-      "Hubert": 55.91,
-      "Mateusz": 57.05
+      "Hubert Sułek": 55.91,
+      "Mateusz Pi?ta": 57.05
     }
   },
   {
@@ -3929,19 +3929,19 @@
     "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
     "category": "szerszen_cup",
     "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 3",
-    "player1": "Adrian",
+    "player1": "Adrian Ochel",
     "player2": "Grzegorz",
     "score": "3:2",
     "fast_legs_count": {
-      "Adrian": 0,
+      "Adrian Ochel": 0,
       "Grzegorz": 0
     },
     "fast_legs": {
-      "Adrian": [],
+      "Adrian Ochel": [],
       "Grzegorz": []
     },
     "average": {
-      "Adrian": 49.97,
+      "Adrian Ochel": 49.97,
       "Grzegorz": 53.32
     }
   },
@@ -3994,21 +3994,21 @@
     "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
     "category": "szerszen_cup",
     "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 4",
-    "player1": "Hubert",
+    "player1": "Hubert Sułek",
     "player2": "Dominik",
     "score": "3:0",
     "fast_legs_count": {
-      "Hubert": 1,
+      "Hubert Sułek": 1,
       "Dominik": 0
     },
     "fast_legs": {
-      "Hubert": [
+      "Hubert Sułek": [
         18
       ],
       "Dominik": []
     },
     "average": {
-      "Hubert": 73.92,
+      "Hubert Sułek": 73.92,
       "Dominik": 41.21
     }
   },
@@ -4017,19 +4017,19 @@
     "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
     "category": "szerszen_cup",
     "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 1",
-    "player1": "Roman",
+    "player1": "Roman Flasza",
     "player2": "Waldemar",
     "score": "2:3",
     "fast_legs_count": {
-      "Roman": 0,
+      "Roman Flasza": 0,
       "Waldemar": 0
     },
     "fast_legs": {
-      "Roman": [],
+      "Roman Flasza": [],
       "Waldemar": []
     },
     "average": {
-      "Roman": 57.77,
+      "Roman Flasza": 57.77,
       "Waldemar": 60.75
     }
   },
@@ -4060,19 +4060,19 @@
     "category": "szerszen_cup",
     "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 4",
     "player1": "Daniel",
-    "player2": "Mateusz",
+    "player2": "Mateusz Pi?ta",
     "score": "1:3",
     "fast_legs_count": {
       "Daniel": 0,
-      "Mateusz": 0
+      "Mateusz Pi?ta": 0
     },
     "fast_legs": {
       "Daniel": [],
-      "Mateusz": []
+      "Mateusz Pi?ta": []
     },
     "average": {
       "Daniel": 56.65,
-      "Mateusz": 60.79
+      "Mateusz Pi?ta": 60.79
     }
   },
   {
@@ -4101,19 +4101,19 @@
     "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
     "category": "szerszen_cup",
     "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 1",
-    "player1": "Roman",
+    "player1": "Roman Flasza",
     "player2": "Tomek G",
     "score": "2:3",
     "fast_legs_count": {
-      "Roman": 0,
+      "Roman Flasza": 0,
       "Tomek G": 0
     },
     "fast_legs": {
-      "Roman": [],
+      "Roman Flasza": [],
       "Tomek G": []
     },
     "average": {
-      "Roman": 49.15,
+      "Roman Flasza": 49.15,
       "Tomek G": 49.61
     }
   },
@@ -4122,19 +4122,19 @@
     "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
     "category": "szerszen_cup",
     "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 4",
-    "player1": "Mateusz",
+    "player1": "Mateusz Pi?ta",
     "player2": "Dominik",
     "score": "3:0",
     "fast_legs_count": {
-      "Mateusz": 0,
+      "Mateusz Pi?ta": 0,
       "Dominik": 0
     },
     "fast_legs": {
-      "Mateusz": [],
+      "Mateusz Pi?ta": [],
       "Dominik": []
     },
     "average": {
-      "Mateusz": 60.93,
+      "Mateusz Pi?ta": 60.93,
       "Dominik": 44.75
     }
   },
@@ -4207,19 +4207,19 @@
     "category": "szerszen_cup",
     "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 3",
     "player1": "Wojtek",
-    "player2": "Adrian",
+    "player2": "Adrian Ochel",
     "score": "3:0",
     "fast_legs_count": {
       "Wojtek": 0,
-      "Adrian": 0
+      "Adrian Ochel": 0
     },
     "fast_legs": {
       "Wojtek": [],
-      "Adrian": []
+      "Adrian Ochel": []
     },
     "average": {
       "Wojtek": 54.33,
-      "Adrian": 51.32
+      "Adrian Ochel": 51.32
     }
   },
   {
@@ -4249,19 +4249,19 @@
     "category": "szerszen_cup",
     "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 4",
     "player1": "Daniel",
-    "player2": "Hubert",
+    "player2": "Hubert Sułek",
     "score": "2:3",
     "fast_legs_count": {
       "Daniel": 0,
-      "Hubert": 0
+      "Hubert Sułek": 0
     },
     "fast_legs": {
       "Daniel": [],
-      "Hubert": []
+      "Hubert Sułek": []
     },
     "average": {
       "Daniel": 55.51,
-      "Hubert": 54.25
+      "Hubert Sułek": 54.25
     }
   },
   {
