@@ -2955,15 +2955,15 @@
     "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
     "category": "szerszen_cup",
     "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Finał",
-    "player1": "Mateusz Pi?ta",
+    "player1": "Mateusz Pięta",
     "player2": "Lipka",
     "score": "3:4",
     "max_count": {
-      "Mateusz Pi?ta": 0,
+      "Mateusz Pięta": 0,
       "Lipka": 1
     },
     "maxes": {
-      "Mateusz Pi?ta": [],
+      "Mateusz Pięta": [],
       "Lipka": [
         180
       ]
@@ -2975,15 +2975,15 @@
     "category": "szerszen_cup",
     "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Półfinał",
     "player1": "Waldemar",
-    "player2": "Mateusz Pi?ta",
+    "player2": "Mateusz Pięta",
     "score": "0:3",
     "max_count": {
       "Waldemar": 0,
-      "Mateusz Pi?ta": 1
+      "Mateusz Pięta": 1
     },
     "maxes": {
       "Waldemar": [],
-      "Mateusz Pi?ta": [
+      "Mateusz Pięta": [
         180
       ]
     }
@@ -3010,15 +3010,15 @@
     "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
     "category": "szerszen_cup",
     "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Top 8",
-    "player1": "Mateusz Pi?ta",
+    "player1": "Mateusz Pięta",
     "player2": "Miedziany",
     "score": "3:2",
     "max_count": {
-      "Mateusz Pi?ta": 0,
+      "Mateusz Pięta": 0,
       "Miedziany": 0
     },
     "maxes": {
-      "Mateusz Pi?ta": [],
+      "Mateusz Pięta": [],
       "Miedziany": []
     }
   },
@@ -3164,15 +3164,15 @@
     "category": "szerszen_cup",
     "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 4",
     "player1": "Hubert Sułek",
-    "player2": "Mateusz Pi?ta",
+    "player2": "Mateusz Pięta",
     "score": "2:3",
     "max_count": {
       "Hubert Sułek": 0,
-      "Mateusz Pi?ta": 0
+      "Mateusz Pięta": 0
     },
     "maxes": {
       "Hubert Sułek": [],
-      "Mateusz Pi?ta": []
+      "Mateusz Pięta": []
     }
   },
   {
@@ -3319,15 +3319,15 @@
     "category": "szerszen_cup",
     "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 4",
     "player1": "Daniel",
-    "player2": "Mateusz Pi?ta",
+    "player2": "Mateusz Pięta",
     "score": "1:3",
     "max_count": {
       "Daniel": 0,
-      "Mateusz Pi?ta": 0
+      "Mateusz Pięta": 0
     },
     "maxes": {
       "Daniel": [],
-      "Mateusz Pi?ta": []
+      "Mateusz Pięta": []
     }
   },
   {
@@ -3369,15 +3369,15 @@
     "tournament": "Szerszeń Cup 3/5 — Jesień 2026",
     "category": "szerszen_cup",
     "title": "Tomi Dart Club Jesień 2026 Szerszeń Cup 3z5 Grupa 4",
-    "player1": "Mateusz Pi?ta",
+    "player1": "Mateusz Pięta",
     "player2": "Dominik",
     "score": "3:0",
     "max_count": {
-      "Mateusz Pi?ta": 0,
+      "Mateusz Pięta": 0,
       "Dominik": 0
     },
     "maxes": {
-      "Mateusz Pi?ta": [],
+      "Mateusz Pięta": [],
       "Dominik": []
     }
   },
