@@ -1,5 +1,722 @@
 [
   {
+    "tmid": "t_76AK_7053_lg_0_knof_wtkR_xD73",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Piotrek Gryga",
+    "player2": "Tomasz Krzysztof",
+    "score": "7:0",
+    "fast_legs_count": {
+      "Piotrek Gryga": 0,
+      "Tomasz Krzysztof": 0
+    },
+    "fast_legs": {
+      "Piotrek Gryga": [],
+      "Tomasz Krzysztof": []
+    },
+    "average": {
+      "Piotrek Gryga": 59.440677966101696,
+      "Tomasz Krzysztof": 50.741379310344826
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_p12h_h46b_kSVd",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Tomi Tomasz",
+    "player2": "Mateusz Pięta",
+    "score": "3:7",
+    "fast_legs_count": {
+      "Tomi Tomasz": 0,
+      "Mateusz Pięta": 0
+    },
+    "fast_legs": {
+      "Tomi Tomasz": [],
+      "Mateusz Pięta": []
+    },
+    "average": {
+      "Tomi Tomasz": 48.17307692307692,
+      "Mateusz Pięta": 55.2
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_gehq_RNEe_UWZy",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Jarosław Gryga",
+    "player2": "Łukasz Konieczny",
+    "score": "0:7",
+    "fast_legs_count": {
+      "Jarosław Gryga": 0,
+      "Łukasz Konieczny": 3
+    },
+    "fast_legs": {
+      "Jarosław Gryga": [],
+      "Łukasz Konieczny": [
+        18,
+        18,
+        18
+      ]
+    },
+    "average": {
+      "Jarosław Gryga": 44.3448275862069,
+      "Łukasz Konieczny": 59.440677966101696
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_tqet_HJ15_xD73",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Tomasz Krzysztof",
+    "player2": "Franciszek Kukiełka",
+    "score": "3:7",
+    "fast_legs_count": {
+      "Tomasz Krzysztof": 0,
+      "Franciszek Kukiełka": 1
+    },
+    "fast_legs": {
+      "Tomasz Krzysztof": [],
+      "Franciszek Kukiełka": [
+        15
+      ]
+    },
+    "average": {
+      "Tomasz Krzysztof": 51.47950819672131,
+      "Franciszek Kukiełka": 57.850202429149796
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_28xs_UWZy_wtkR",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Jarosław Gryga",
+    "player2": "Piotrek Gryga",
+    "score": "0:7",
+    "fast_legs_count": {
+      "Jarosław Gryga": 0,
+      "Piotrek Gryga": 1
+    },
+    "fast_legs": {
+      "Jarosław Gryga": [],
+      "Piotrek Gryga": [
+        18
+      ]
+    },
+    "average": {
+      "Jarosław Gryga": 44.113207547169814,
+      "Piotrek Gryga": 64.94444444444444
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_c8xu_3fIJ_kSVd",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Hubert Sułek",
+    "player2": "Mateusz Pięta",
+    "score": "4:7",
+    "fast_legs_count": {
+      "Hubert Sułek": 0,
+      "Mateusz Pięta": 0
+    },
+    "fast_legs": {
+      "Hubert Sułek": [],
+      "Mateusz Pięta": []
+    },
+    "average": {
+      "Hubert Sułek": 58.74045801526717,
+      "Mateusz Pięta": 58.62595419847328
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_rwcs_BPcZ_RNEe",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Łukasz Konieczny",
+    "player2": "Adrian Ochel",
+    "score": "7:3",
+    "fast_legs_count": {
+      "Łukasz Konieczny": 3,
+      "Adrian Ochel": 0
+    },
+    "fast_legs": {
+      "Łukasz Konieczny": [
+        17,
+        18,
+        18
+      ],
+      "Adrian Ochel": []
+    },
+    "average": {
+      "Łukasz Konieczny": 59.07692307692308,
+      "Adrian Ochel": 55.19753086419753
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_ixgh_h46b_xD73",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Tomasz Krzysztof",
+    "player2": "Tomi Tomasz",
+    "score": "4:7",
+    "fast_legs_count": {
+      "Tomasz Krzysztof": 1,
+      "Tomi Tomasz": 0
+    },
+    "fast_legs": {
+      "Tomasz Krzysztof": [
+        17
+      ],
+      "Tomi Tomasz": []
+    },
+    "average": {
+      "Tomasz Krzysztof": 49.10971786833856,
+      "Tomi Tomasz": 49.6125
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_lokk_BPcZ_wtkR",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Piotrek Gryga",
+    "player2": "Adrian Ochel",
+    "score": "7:2",
+    "fast_legs_count": {
+      "Piotrek Gryga": 1,
+      "Adrian Ochel": 0
+    },
+    "fast_legs": {
+      "Piotrek Gryga": [
+        18
+      ],
+      "Adrian Ochel": []
+    },
+    "average": {
+      "Piotrek Gryga": 59.933035714285715,
+      "Adrian Ochel": 54.42857142857143
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_cbgq_UWZy_vdwh",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Jarosław Gryga",
+    "player2": "Daniel Czernecki",
+    "score": "1:7",
+    "fast_legs_count": {
+      "Jarosław Gryga": 0,
+      "Daniel Czernecki": 0
+    },
+    "fast_legs": {
+      "Jarosław Gryga": [],
+      "Daniel Czernecki": []
+    },
+    "average": {
+      "Jarosław Gryga": 40.3974358974359,
+      "Daniel Czernecki": 51.76293103448276
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_lzza_3fIJ_RNEe",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Hubert Sułek",
+    "player2": "Łukasz Konieczny",
+    "score": "2:7",
+    "fast_legs_count": {
+      "Hubert Sułek": 0,
+      "Łukasz Konieczny": 1
+    },
+    "fast_legs": {
+      "Hubert Sułek": [],
+      "Łukasz Konieczny": [
+        18
+      ]
+    },
+    "average": {
+      "Hubert Sułek": 56.04545454545455,
+      "Łukasz Konieczny": 59.879464285714285
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_ygkt_HJ15_kSVd",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Mateusz Pięta",
+    "player2": "Franciszek Kukiełka",
+    "score": "7:4",
+    "fast_legs_count": {
+      "Mateusz Pięta": 0,
+      "Franciszek Kukiełka": 0
+    },
+    "fast_legs": {
+      "Mateusz Pięta": [],
+      "Franciszek Kukiełka": []
+    },
+    "average": {
+      "Mateusz Pięta": 52.67,
+      "Franciszek Kukiełka": 51.96
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_edzw_BPcZ_vdwh",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Daniel Czernecki",
+    "player2": "Adrian Ochel",
+    "score": "5:7",
+    "fast_legs_count": {
+      "Daniel Czernecki": 0,
+      "Adrian Ochel": 0
+    },
+    "fast_legs": {
+      "Daniel Czernecki": [],
+      "Adrian Ochel": []
+    },
+    "average": {
+      "Daniel Czernecki": 56.80276816608997,
+      "Adrian Ochel": 55.910034602076124
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_l5ji_RNEe_xD73",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Tomasz Krzysztof",
+    "player2": "Łukasz Konieczny",
+    "score": "1:7",
+    "fast_legs_count": {
+      "Tomasz Krzysztof": 0,
+      "Łukasz Konieczny": 0
+    },
+    "fast_legs": {
+      "Tomasz Krzysztof": [],
+      "Łukasz Konieczny": []
+    },
+    "average": {
+      "Tomasz Krzysztof": 47.16577540106952,
+      "Łukasz Konieczny": 63.09473684210526
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_work_3fIJ_vdwh",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Hubert Sułek",
+    "player2": "Daniel Czernecki",
+    "score": "1:7",
+    "fast_legs_count": {
+      "Hubert Sułek": 0,
+      "Daniel Czernecki": 0
+    },
+    "fast_legs": {
+      "Hubert Sułek": [],
+      "Daniel Czernecki": []
+    },
+    "average": {
+      "Hubert Sułek": 50.064935064935064,
+      "Daniel Czernecki": 49.17948717948718
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_kvmb_BPcZ_RNEe",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Adrian Ochel",
+    "player2": "Łukasz Konieczny",
+    "score": "4:7",
+    "fast_legs_count": {
+      "Adrian Ochel": 0,
+      "Łukasz Konieczny": 1
+    },
+    "fast_legs": {
+      "Adrian Ochel": [],
+      "Łukasz Konieczny": [
+        18
+      ]
+    },
+    "average": {
+      "Adrian Ochel": 58.854330708661415,
+      "Łukasz Konieczny": 61.284046692607006
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_e83k_vdwh_xD73",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Daniel Czernecki",
+    "player2": "Tomasz Krzysztof",
+    "score": "6:6",
+    "fast_legs_count": {
+      "Daniel Czernecki": 0,
+      "Tomasz Krzysztof": 0
+    },
+    "fast_legs": {
+      "Daniel Czernecki": [],
+      "Tomasz Krzysztof": []
+    },
+    "average": {
+      "Daniel Czernecki": 50.7289156626506,
+      "Tomasz Krzysztof": 51.797014925373134
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_chsw_HJ15_h46b",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Franciszek Kukiełka",
+    "player2": "Tomi Tomasz",
+    "score": "7:3",
+    "fast_legs_count": {
+      "Franciszek Kukiełka": 0,
+      "Tomi Tomasz": 0
+    },
+    "fast_legs": {
+      "Franciszek Kukiełka": [],
+      "Tomi Tomasz": []
+    },
+    "average": {
+      "Franciszek Kukiełka": 59.568,
+      "Tomi Tomasz": 56.0722891566265
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_mxjn_UWZy_kSVd",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Jarosław Gryga",
+    "player2": "Mateusz Pięta",
+    "score": "3:7",
+    "fast_legs_count": {
+      "Jarosław Gryga": 0,
+      "Mateusz Pięta": 0
+    },
+    "fast_legs": {
+      "Jarosław Gryga": [],
+      "Mateusz Pięta": []
+    },
+    "average": {
+      "Jarosław Gryga": 49.916058394160586,
+      "Mateusz Pięta": 52.895306859205775
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_p8sh_3fIJ_wtkR",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Piotrek Gryga",
+    "player2": "Hubert Sułek",
+    "score": "7:2",
+    "fast_legs_count": {
+      "Piotrek Gryga": 1,
+      "Hubert Sułek": 0
+    },
+    "fast_legs": {
+      "Piotrek Gryga": [
+        17
+      ],
+      "Hubert Sułek": []
+    },
+    "average": {
+      "Piotrek Gryga": 61.514150943396224,
+      "Hubert Sułek": 57.40191387559808
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_m9z8_ZLBi_clh0",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Mariusz Olchawa",
+    "player2": "Julian Samek",
+    "score": "4:7",
+    "fast_legs_count": {
+      "Mariusz Olchawa": 0,
+      "Julian Samek": 0
+    },
+    "fast_legs": {
+      "Mariusz Olchawa": [],
+      "Julian Samek": []
+    },
+    "average": {
+      "Mariusz Olchawa": 45.01685393258427,
+      "Julian Samek": 45.87042253521127
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_em2a_BPcZ_xD73",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Tomasz Krzysztof",
+    "player2": "Adrian Ochel",
+    "score": "7:5",
+    "fast_legs_count": {
+      "Tomasz Krzysztof": 0,
+      "Adrian Ochel": 0
+    },
+    "fast_legs": {
+      "Tomasz Krzysztof": [],
+      "Adrian Ochel": []
+    },
+    "average": {
+      "Tomasz Krzysztof": 51.54205607476636,
+      "Adrian Ochel": 55.67507886435331
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_5ror_ZLBi_wtkR",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Piotrek Gryga",
+    "player2": "Julian Samek",
+    "score": "7:1",
+    "fast_legs_count": {
+      "Piotrek Gryga": 2,
+      "Julian Samek": 0
+    },
+    "fast_legs": {
+      "Piotrek Gryga": [
+        14,
+        18
+      ],
+      "Julian Samek": []
+    },
+    "average": {
+      "Piotrek Gryga": 66.59322033898304,
+      "Julian Samek": 50.69822485207101
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_eqcc_kSVd_vdwh",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Daniel Czernecki",
+    "player2": "Mateusz Pięta",
+    "score": "1:7",
+    "fast_legs_count": {
+      "Daniel Czernecki": 0,
+      "Mateusz Pięta": 1
+    },
+    "fast_legs": {
+      "Daniel Czernecki": [],
+      "Mateusz Pięta": [
+        18
+      ]
+    },
+    "average": {
+      "Daniel Czernecki": 55.39393939393939,
+      "Mateusz Pięta": 59.149253731343286
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_9lqf_HJ15_UWZy",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Jarosław Gryga",
+    "player2": "Franciszek Kukiełka",
+    "score": "3:7",
+    "fast_legs_count": {
+      "Jarosław Gryga": 0,
+      "Franciszek Kukiełka": 1
+    },
+    "fast_legs": {
+      "Jarosław Gryga": [],
+      "Franciszek Kukiełka": [
+        18
+      ]
+    },
+    "average": {
+      "Jarosław Gryga": 52.32644628099174,
+      "Franciszek Kukiełka": 59.412244897959184
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_w0ej_3fIJ_h46b",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Tomi Tomasz",
+    "player2": "Hubert Sułek",
+    "score": "7:1",
+    "fast_legs_count": {
+      "Tomi Tomasz": 0,
+      "Hubert Sułek": 0
+    },
+    "fast_legs": {
+      "Tomi Tomasz": [],
+      "Hubert Sułek": []
+    },
+    "average": {
+      "Tomi Tomasz": 50.25941422594142,
+      "Hubert Sułek": 47.69491525423729
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_wwgn_kSVd_wtkR",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Piotrek Gryga",
+    "player2": "Mateusz Pięta",
+    "score": "6:6",
+    "fast_legs_count": {
+      "Piotrek Gryga": 1,
+      "Mateusz Pięta": 1
+    },
+    "fast_legs": {
+      "Piotrek Gryga": [
+        18
+      ],
+      "Mateusz Pięta": [
+        17
+      ]
+    },
+    "average": {
+      "Piotrek Gryga": 62.267175572519086,
+      "Mateusz Pięta": 63.98455598455598
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_9gqj_clh0_xD73",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Tomasz Krzysztof",
+    "player2": "Mariusz Olchawa",
+    "score": "7:4",
+    "fast_legs_count": {
+      "Tomasz Krzysztof": 0,
+      "Mariusz Olchawa": 0
+    },
+    "fast_legs": {
+      "Tomasz Krzysztof": [],
+      "Mariusz Olchawa": []
+    },
+    "average": {
+      "Tomasz Krzysztof": 50.41509433962264,
+      "Mariusz Olchawa": 47.92429022082019
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_ixvi_BPcZ_UWZy",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Jarosław Gryga",
+    "player2": "Adrian Ochel",
+    "score": "3:7",
+    "fast_legs_count": {
+      "Jarosław Gryga": 0,
+      "Adrian Ochel": 0
+    },
+    "fast_legs": {
+      "Jarosław Gryga": [],
+      "Adrian Ochel": []
+    },
+    "average": {
+      "Jarosław Gryga": 46.31707317073171,
+      "Adrian Ochel": 50.260416666666664
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_zsyt_h46b_vdwh",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Daniel Czernecki",
+    "player2": "Tomi Tomasz",
+    "score": "7:4",
+    "fast_legs_count": {
+      "Daniel Czernecki": 0,
+      "Tomi Tomasz": 0
+    },
+    "fast_legs": {
+      "Daniel Czernecki": [],
+      "Tomi Tomasz": []
+    },
+    "average": {
+      "Daniel Czernecki": 50.41121495327103,
+      "Tomi Tomasz": 49.07142857142857
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_6obp_HJ15_ZLBi",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Franciszek Kukiełka",
+    "player2": "Julian Samek",
+    "score": "7:4",
+    "fast_legs_count": {
+      "Franciszek Kukiełka": 1,
+      "Julian Samek": 0
+    },
+    "fast_legs": {
+      "Franciszek Kukiełka": [
+        16
+      ],
+      "Julian Samek": []
+    },
+    "average": {
+      "Franciszek Kukiełka": 59.269090909090906,
+      "Julian Samek": 52.64233576642336
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_nbcc_3fIJ_clh0",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Mariusz Olchawa",
+    "player2": "Hubert Sułek",
+    "score": "7:4",
+    "fast_legs_count": {
+      "Mariusz Olchawa": 0,
+      "Hubert Sułek": 1
+    },
+    "fast_legs": {
+      "Mariusz Olchawa": [],
+      "Hubert Sułek": [
+        18
+      ]
+    },
+    "average": {
+      "Mariusz Olchawa": 45.0,
+      "Hubert Sułek": 46.76521739130435
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_hac7_HJ15_vdwh",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Franciszek Kukiełka",
+    "player2": "Daniel Czernecki",
+    "score": "7:4",
+    "fast_legs_count": {
+      "Franciszek Kukiełka": 0,
+      "Daniel Czernecki": 0
+    },
+    "fast_legs": {
+      "Franciszek Kukiełka": [],
+      "Daniel Czernecki": []
+    },
+    "average": {
+      "Franciszek Kukiełka": 53.282828282828284,
+      "Daniel Czernecki": 50.1
+    }
+  },
+  {
+    "tmid": "t_76AK_7053_lg_0_evfn_BPcZ_ZLBi",
+    "title": "Tomi Dart Club Jesień 2026 1 Liga",
+    "group": null,
+    "player1": "Adrian Ochel",
+    "player2": "Julian Samek",
+    "score": "7:0",
+    "fast_legs_count": {
+      "Adrian Ochel": 0,
+      "Julian Samek": 0
+    },
+    "fast_legs": {
+      "Adrian Ochel": [],
+      "Julian Samek": []
+    },
+    "average": {
+      "Adrian Ochel": 51.5735294117647,
+      "Julian Samek": 49.24242424242424
+    }
+  },
+  {
     "tmid": "t_76AK_7053_lg_0_337g_BPcZ_HJ15",
     "title": "Tomi Dart Club Jesień 2026 1 Liga",
     "group": null,
